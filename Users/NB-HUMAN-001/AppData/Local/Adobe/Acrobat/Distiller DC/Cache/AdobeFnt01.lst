@@ -1,0 +1,7127 @@
+%!Adobe-FontList 1.16
+%Locale:0x409
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514fix.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514fixe.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514fixg.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514fixr.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514fixt.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514oem.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514oeme.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514oemg.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514oemr.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514oemt.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514sys.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514syse.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514sysg.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514sysr.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\8514syst.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\85775.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\85855.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\85f1255.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\85f1256.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\85f1257.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\85f874.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\85s1255.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\85s1256.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\85s1257.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\85s874.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:AngsanaNew
+FamilyName:Angsana New
+StyleName:Regular
+FullName:Angsana New
+MenuName:Angsana New
+StyleBits:0
+FamilyNameNative:Angsana New
+StyleNameNative:Regular
+FullNameNative:Angsana New Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\angsana.ttc
+TTCOffset:56
+DataFormat:sfntData
+FileLength:409040
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Angsana New
+NameArray:0,Win,1,Angsana New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:AngsanaNew-Bold
+FamilyName:Angsana New
+StyleName:Bold
+FullName:Angsana New Bold
+MenuName:Angsana New
+StyleBits:2
+FamilyNameNative:Angsana New
+StyleNameNative:Bold
+FullNameNative:Angsana New Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\angsana.ttc
+TTCOffset:404
+DataFormat:sfntData
+FileLength:409040
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Angsana New Bold
+NameArray:0,Win,1,Angsana New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:AngsanaNew-BoldItalic
+FamilyName:Angsana New
+StyleName:Bold Italic
+FullName:Angsana New Bold Italic
+MenuName:Angsana New
+StyleBits:3
+FamilyNameNative:Angsana New
+StyleNameNative:Bold Italic
+FullNameNative:Angsana New Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\angsana.ttc
+TTCOffset:752
+DataFormat:sfntData
+FileLength:409040
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Angsana New Bold Italic
+NameArray:0,Win,1,Angsana New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:AngsanaNew-Italic
+FamilyName:Angsana New
+StyleName:Italic
+FullName:Angsana New Italic
+MenuName:Angsana New
+StyleBits:1
+FamilyNameNative:Angsana New
+StyleNameNative:Italic
+FullNameNative:Angsana New Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\angsana.ttc
+TTCOffset:1100
+DataFormat:sfntData
+FileLength:409040
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Angsana New Italic
+NameArray:0,Win,1,Angsana New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:AngsanaUPC
+FamilyName:AngsanaUPC
+StyleName:Regular
+FullName:AngsanaUPC
+MenuName:AngsanaUPC
+StyleBits:0
+FamilyNameNative:AngsanaUPC
+StyleNameNative:Regular
+FullNameNative:AngsanaUPC Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\angsana.ttc
+TTCOffset:1448
+DataFormat:sfntData
+FileLength:409040
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,AngsanaUPC
+NameArray:0,Win,1,AngsanaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:AngsanaUPC-Bold
+FamilyName:AngsanaUPC
+StyleName:Bold
+FullName:AngsanaUPC Bold
+MenuName:AngsanaUPC
+StyleBits:2
+FamilyNameNative:AngsanaUPC
+StyleNameNative:Bold
+FullNameNative:AngsanaUPC Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\angsana.ttc
+TTCOffset:1796
+DataFormat:sfntData
+FileLength:409040
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,AngsanaUPC Bold
+NameArray:0,Win,1,AngsanaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:AngsanaUPC-BoldItalic
+FamilyName:AngsanaUPC
+StyleName:Bold Italic
+FullName:AngsanaUPC Bold Italic
+MenuName:AngsanaUPC
+StyleBits:3
+FamilyNameNative:AngsanaUPC
+StyleNameNative:Bold Italic
+FullNameNative:AngsanaUPC Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\angsana.ttc
+TTCOffset:2144
+DataFormat:sfntData
+FileLength:409040
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,AngsanaUPC Bold Italic
+NameArray:0,Win,1,AngsanaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:AngsanaUPC-Italic
+FamilyName:AngsanaUPC
+StyleName:Italic
+FullName:AngsanaUPC Italic
+MenuName:AngsanaUPC
+StyleBits:1
+FamilyNameNative:AngsanaUPC
+StyleNameNative:Italic
+FullNameNative:AngsanaUPC Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\angsana.ttc
+TTCOffset:2492
+DataFormat:sfntData
+FileLength:409040
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,AngsanaUPC Italic
+NameArray:0,Win,1,AngsanaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BookAntiqua-Bold
+FamilyName:Book Antiqua
+StyleName:Bold
+FullName:Book Antiqua Bold
+MenuName:Book Antiqua
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ANTQUAB.TTF
+DataFormat:sfntData
+FileLength:151000
+FileModTime:1764543568
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Book Antiqua Bold
+NameArray:0,Win,1,Book Antiqua
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BookAntiqua-BoldItalic
+FamilyName:Book Antiqua
+StyleName:Bold Italic
+FullName:Book Antiqua Bold Italic
+MenuName:Book Antiqua
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ANTQUABI.TTF
+DataFormat:sfntData
+FileLength:150416
+FileModTime:1764543568
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Book Antiqua Bold Italic
+NameArray:0,Win,1,Book Antiqua
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BookAntiqua-Italic
+FamilyName:Book Antiqua
+StyleName:Italic
+FullName:Book Antiqua Italic
+MenuName:Book Antiqua
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ANTQUAI.TTF
+DataFormat:sfntData
+FileLength:149092
+FileModTime:1764543568
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Book Antiqua Italic
+NameArray:0,Win,1,Book Antiqua
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\app775.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\app850.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\app852.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\app855.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\app857.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\app866.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\app932.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\app936.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\app949.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\app950.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:ArialMT
+FamilyName:Arial
+StyleName:Regular
+FullName:Arial
+MenuName:Arial
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\arial.ttf
+DataFormat:sfntData
+FileLength:1045960
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Arial
+NameArray:0,Win,1,Arial
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Arial-BoldMT
+FamilyName:Arial
+StyleName:Bold
+FullName:Arial Bold
+MenuName:Arial
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\arialbd.ttf
+DataFormat:sfntData
+FileLength:990208
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Arial Bold
+NameArray:0,Win,1,Arial
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Arial-BoldItalicMT
+FamilyName:Arial
+StyleName:Bold Italic
+FullName:Arial Bold Italic
+MenuName:Arial
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\arialbi.ttf
+DataFormat:sfntData
+FileLength:730804
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Arial Bold Italic
+NameArray:0,Win,1,Arial
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Arial-ItalicMT
+FamilyName:Arial
+StyleName:Italic
+FullName:Arial Italic
+MenuName:Arial
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ariali.ttf
+DataFormat:sfntData
+FileLength:727152
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Arial Italic
+NameArray:0,Win,1,Arial
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:ArialNarrow
+FamilyName:Arial
+StyleName:Narrow
+FullName:Arial Narrow
+MenuName:Arial Narrow
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ARIALN.TTF
+DataFormat:sfntData
+FileLength:175956
+FileModTime:1764543568
+WeightClass:400
+WidthClass:3
+AngleClass:0
+NameArray:0,Mac,4,Arial Narrow
+NameArray:0,Win,1,Arial Narrow
+NameArray:0,Win,16,Arial
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:ArialNarrow-Bold
+FamilyName:Arial
+StyleName:Narrow Bold
+FullName:Arial Narrow Bold
+MenuName:Arial Narrow
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ARIALNB.TTF
+DataFormat:sfntData
+FileLength:180740
+FileModTime:1764543568
+WeightClass:700
+WidthClass:3
+AngleClass:0
+NameArray:0,Mac,4,Arial Narrow Bold
+NameArray:0,Win,1,Arial Narrow
+NameArray:0,Win,16,Arial
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:ArialNarrow-BoldItalic
+FamilyName:Arial
+StyleName:Narrow Bold Italic
+FullName:Arial Narrow Bold Italic
+MenuName:Arial Narrow
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ARIALNBI.TTF
+DataFormat:sfntData
+FileLength:180084
+FileModTime:1764543568
+WeightClass:700
+WidthClass:3
+AngleClass:1
+NameArray:0,Mac,4,Arial Narrow Bold Italic
+NameArray:0,Win,1,Arial Narrow
+NameArray:0,Win,16,Arial
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:ArialNarrow-Italic
+FamilyName:Arial
+StyleName:Narrow Italic
+FullName:Arial Narrow Italic
+MenuName:Arial Narrow
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ARIALNI.TTF
+DataFormat:sfntData
+FileLength:181124
+FileModTime:1764543568
+WeightClass:400
+WidthClass:3
+AngleClass:1
+NameArray:0,Mac,4,Arial Narrow Italic
+NameArray:0,Win,1,Arial Narrow
+NameArray:0,Win,16,Arial
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Arial-Black
+FamilyName:Arial
+StyleName:Black
+FullName:Arial Black
+MenuName:Arial Black
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ariblk.ttf
+DataFormat:sfntData
+FileLength:167592
+FileModTime:1651875558
+WeightClass:900
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Arial Black
+NameArray:0,Win,1,Arial Black
+NameArray:0,Win,16,Arial
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Bahnschrift
+FamilyName:Bahnschrift
+StyleName:Regular
+FullName:Bahnschrift
+MenuName:Bahnschrift
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\bahnschrift.ttf
+DataFormat:sfntData
+FileLength:338468
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Bahnschrift
+NameArray:0,Win,1,Bahnschrift
+NameArray:0,Win,16,Bahnschrift
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BookAntiqua
+FamilyName:Book Antiqua
+StyleName:Regular
+FullName:Book Antiqua
+MenuName:Book Antiqua
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\BKANT.TTF
+DataFormat:sfntData
+FileLength:155528
+FileModTime:1764543555
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Book Antiqua
+NameArray:0,Win,1,Book Antiqua
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BookmanOldStyle
+FamilyName:Bookman Old Style
+StyleName:Regular
+FullName:Bookman Old Style
+MenuName:Bookman Old Style
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\BOOKOS.TTF
+DataFormat:sfntData
+FileLength:160940
+FileModTime:1764543555
+WeightClass:300
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Bookman Old Style
+NameArray:0,Win,1,Bookman Old Style
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BookmanOldStyle-Bold
+FamilyName:Bookman Old Style
+StyleName:Bold
+FullName:Bookman Old Style Bold
+MenuName:Bookman Old Style
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\BOOKOSB.TTF
+DataFormat:sfntData
+FileLength:154576
+FileModTime:1764543555
+WeightClass:600
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Bookman Old Style Bold
+NameArray:0,Win,1,Bookman Old Style
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BookmanOldStyle-BoldItalic
+FamilyName:Bookman Old Style
+StyleName:Bold Italic
+FullName:Bookman Old Style Bold Italic
+MenuName:Bookman Old Style
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\BOOKOSBI.TTF
+DataFormat:sfntData
+FileLength:162460
+FileModTime:1764543555
+WeightClass:600
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Bookman Old Style Bold Italic
+NameArray:0,Win,1,Bookman Old Style
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BookmanOldStyle-Italic
+FamilyName:Bookman Old Style
+StyleName:Italic
+FullName:Bookman Old Style Italic
+MenuName:Bookman Old Style
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\BOOKOSI.TTF
+DataFormat:sfntData
+FileLength:161020
+FileModTime:1764543555
+WeightClass:300
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Bookman Old Style Italic
+NameArray:0,Win,1,Bookman Old Style
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BrowalliaNew
+FamilyName:Browallia New
+StyleName:Regular
+FullName:Browallia New
+MenuName:Browallia New
+StyleBits:0
+FamilyNameNative:Browallia New
+StyleNameNative:Regular
+FullNameNative:Browallia New Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\browalia.ttc
+TTCOffset:56
+DataFormat:sfntData
+FileLength:337284
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Browallia New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BrowalliaNew-Bold
+FamilyName:Browallia New
+StyleName:Bold
+FullName:Browallia New Bold
+MenuName:Browallia New
+StyleBits:2
+FamilyNameNative:Browallia New
+StyleNameNative:Bold
+FullNameNative:Browallia New Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\browalia.ttc
+TTCOffset:404
+DataFormat:sfntData
+FileLength:337284
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Browallia New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BrowalliaNew-BoldItalic
+FamilyName:Browallia New
+StyleName:Bold Italic
+FullName:Browallia New Bold Italic
+MenuName:Browallia New
+StyleBits:3
+FamilyNameNative:Browallia New
+StyleNameNative:Bold Italic
+FullNameNative:Browallia New Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\browalia.ttc
+TTCOffset:752
+DataFormat:sfntData
+FileLength:337284
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,Browallia New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BrowalliaNew-Italic
+FamilyName:Browallia New
+StyleName:Italic
+FullName:Browallia New Italic
+MenuName:Browallia New
+StyleBits:1
+FamilyNameNative:Browallia New
+StyleNameNative:Italic
+FullNameNative:Browallia New Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\browalia.ttc
+TTCOffset:1100
+DataFormat:sfntData
+FileLength:337284
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,Browallia New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BrowalliaUPC
+FamilyName:BrowalliaUPC
+StyleName:Regular
+FullName:BrowalliaUPC
+MenuName:BrowalliaUPC
+StyleBits:0
+FamilyNameNative:BrowalliaUPC
+StyleNameNative:Regular
+FullNameNative:BrowalliaUPC Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\browalia.ttc
+TTCOffset:1448
+DataFormat:sfntData
+FileLength:337284
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,BrowalliaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BrowalliaUPC-Bold
+FamilyName:BrowalliaUPC
+StyleName:Bold
+FullName:BrowalliaUPC Bold
+MenuName:BrowalliaUPC
+StyleBits:2
+FamilyNameNative:BrowalliaUPC
+StyleNameNative:Bold
+FullNameNative:BrowalliaUPC Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\browalia.ttc
+TTCOffset:1796
+DataFormat:sfntData
+FileLength:337284
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,BrowalliaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BrowalliaUPC-BoldItalic
+FamilyName:BrowalliaUPC
+StyleName:Bold Italic
+FullName:BrowalliaUPC Bold Italic
+MenuName:BrowalliaUPC
+StyleBits:3
+FamilyNameNative:BrowalliaUPC
+StyleNameNative:Bold Italic
+FullNameNative:BrowalliaUPC Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\browalia.ttc
+TTCOffset:2144
+DataFormat:sfntData
+FileLength:337284
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,BrowalliaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BrowalliaUPC-Italic
+FamilyName:BrowalliaUPC
+StyleName:Italic
+FullName:BrowalliaUPC Italic
+MenuName:BrowalliaUPC
+StyleBits:1
+FamilyNameNative:BrowalliaUPC
+StyleNameNative:Italic
+FullNameNative:BrowalliaUPC Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\browalia.ttc
+TTCOffset:2492
+DataFormat:sfntData
+FileLength:337284
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,BrowalliaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:BookshelfSymbolSeven
+FamilyName:Bookshelf Symbol 7
+StyleName:Regular
+FullName:Bookshelf Symbol 7
+MenuName:Bookshelf Symbol 7
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\BSSYM7.TTF
+DataFormat:sfntData
+FileLength:54412
+FileModTime:1764543555
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Bookshelf Symbol 7
+NameArray:0,Win,1,Bookshelf Symbol 7
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\c8514fix.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\c8514oem.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\c8514sys.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Calibri
+FamilyName:Calibri
+StyleName:Regular
+FullName:Calibri
+MenuName:Calibri
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\calibri.ttf
+DataFormat:sfntData
+FileLength:1681220
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Calibri
+NameArray:0,Win,1,Calibri
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Calibri-Bold
+FamilyName:Calibri
+StyleName:Bold
+FullName:Calibri Bold
+MenuName:Calibri
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\calibrib.ttf
+DataFormat:sfntData
+FileLength:1647428
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Calibri Bold
+NameArray:0,Win,1,Calibri
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Calibri-Italic
+FamilyName:Calibri
+StyleName:Italic
+FullName:Calibri Italic
+MenuName:Calibri
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\calibrii.ttf
+DataFormat:sfntData
+FileLength:1228564
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Calibri Italic
+NameArray:0,Win,1,Calibri
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Calibri-Light
+FamilyName:Calibri
+StyleName:Light
+FullName:Calibri Light
+MenuName:Calibri Light
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\calibril.ttf
+DataFormat:sfntData
+FileLength:1471248
+FileModTime:1651875558
+WeightClass:300
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,18,Calibri Light
+NameArray:0,Mac,4,Calibri Light
+NameArray:0,Win,1,Calibri Light
+NameArray:0,Win,16,Calibri
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Calibri-LightItalic
+FamilyName:Calibri
+StyleName:Light Italic
+FullName:Calibri Light Italic
+MenuName:Calibri Light
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\calibrili.ttf
+DataFormat:sfntData
+FileLength:1092612
+FileModTime:1651875558
+WeightClass:300
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,18,Calibri Light Italic
+NameArray:0,Mac,4,Calibri Light Italic
+NameArray:0,Win,1,Calibri Light
+NameArray:0,Win,16,Calibri
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Calibri-BoldItalic
+FamilyName:Calibri
+StyleName:Bold Italic
+FullName:Calibri Bold Italic
+MenuName:Calibri
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\calibriz.ttf
+DataFormat:sfntData
+FileLength:1190004
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Calibri Bold Italic
+NameArray:0,Win,1,Calibri
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Cambria
+FamilyName:Cambria
+StyleName:Regular
+FullName:Cambria
+MenuName:Cambria
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\cambria.ttc
+TTCOffset:32
+DataFormat:sfntData
+FileLength:1792664
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Cambria
+NameArray:0,Win,1,Cambria
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CambriaMath
+FamilyName:Cambria Math
+StyleName:Regular
+FullName:Cambria Math
+MenuName:Cambria Math
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\cambria.ttc
+TTCOffset:380
+DataFormat:sfntData
+FileLength:1792664
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Cambria Math
+NameArray:0,Win,1,Cambria Math
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Cambria-Bold
+FamilyName:Cambria
+StyleName:Bold
+FullName:Cambria Bold
+MenuName:Cambria
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\cambriab.ttf
+DataFormat:sfntData
+FileLength:841440
+FileModTime:1651875563
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Cambria Bold
+NameArray:0,Win,1,Cambria
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Cambria-Italic
+FamilyName:Cambria
+StyleName:Italic
+FullName:Cambria Italic
+MenuName:Cambria
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\cambriai.ttf
+DataFormat:sfntData
+FileLength:892620
+FileModTime:1651875563
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Cambria Italic
+NameArray:0,Win,1,Cambria
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Cambria-BoldItalic
+FamilyName:Cambria
+StyleName:Bold Italic
+FullName:Cambria Bold Italic
+MenuName:Cambria
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\cambriaz.ttf
+DataFormat:sfntData
+FileLength:856672
+FileModTime:1651875563
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Cambria Bold Italic
+NameArray:0,Win,1,Cambria
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Candara
+FamilyName:Candara
+StyleName:Regular
+FullName:Candara
+MenuName:Candara
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\Candara.ttf
+DataFormat:sfntData
+FileLength:219532
+FileModTime:1651875563
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Candara
+NameArray:0,Win,1,Candara
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Candara-Bold
+FamilyName:Candara
+StyleName:Bold
+FullName:Candara Bold
+MenuName:Candara
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\Candarab.ttf
+DataFormat:sfntData
+FileLength:227604
+FileModTime:1651875563
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Candara Bold
+NameArray:0,Win,1,Candara
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Candara-Italic
+FamilyName:Candara
+StyleName:Italic
+FullName:Candara Italic
+MenuName:Candara
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\Candarai.ttf
+DataFormat:sfntData
+FileLength:227648
+FileModTime:1651875563
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Candara Italic
+NameArray:0,Win,1,Candara
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Candara-Light
+FamilyName:Candara
+StyleName:Light
+FullName:Candara Light
+MenuName:Candara Light
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\Candaral.ttf
+DataFormat:sfntData
+FileLength:122132
+FileModTime:1651875563
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Candara Light
+NameArray:0,Win,1,Candara Light
+NameArray:0,Win,16,Candara
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Candara-LightItalic
+FamilyName:Candara
+StyleName:Light Italic
+FullName:Candara Light Italic
+MenuName:Candara Light
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\Candarali.ttf
+DataFormat:sfntData
+FileLength:120996
+FileModTime:1651875563
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Candara Light Italic
+NameArray:0,Win,1,Candara Light
+NameArray:0,Win,16,Candara
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Candara-BoldItalic
+FamilyName:Candara
+StyleName:Bold Italic
+FullName:Candara Bold Italic
+MenuName:Candara
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\Candaraz.ttf
+DataFormat:sfntData
+FileLength:229364
+FileModTime:1651875563
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Candara Bold Italic
+NameArray:0,Win,1,Candara
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Century
+FamilyName:Century
+StyleName:Regular
+FullName:Century
+MenuName:Century
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\CENTURY.TTF
+DataFormat:sfntData
+FileLength:165248
+FileModTime:1764543555
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Century
+NameArray:0,Win,1,Century
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga40737.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga40850.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga40852.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga40857.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga40866.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga40869.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga40woa.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga80737.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga80850.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga80852.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga80857.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga80866.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga80869.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cga80woa.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:ComicSansMS
+FamilyName:Comic Sans MS
+StyleName:Regular
+FullName:Comic Sans MS
+MenuName:Comic Sans MS
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\comic.ttf
+DataFormat:sfntData
+FileLength:245600
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Comic Sans MS
+NameArray:0,Win,1,Comic Sans MS
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:ComicSansMS-Bold
+FamilyName:Comic Sans MS
+StyleName:Bold
+FullName:Comic Sans MS Bold
+MenuName:Comic Sans MS
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\comicbd.ttf
+DataFormat:sfntData
+FileLength:229408
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Comic Sans MS Bold
+NameArray:0,Win,1,Comic Sans MS
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:ComicSansMS-Italic
+FamilyName:Comic Sans MS
+StyleName:Italic
+FullName:Comic Sans MS Italic
+MenuName:Comic Sans MS
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\comici.ttf
+DataFormat:sfntData
+FileLength:226708
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Comic Sans MS Italic
+NameArray:0,Win,1,Comic Sans MS
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:ComicSansMS-BoldItalic
+FamilyName:Comic Sans MS
+StyleName:Bold Italic
+FullName:Comic Sans MS Bold Italic
+MenuName:Comic Sans MS
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\comicz.ttf
+DataFormat:sfntData
+FileLength:224252
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Comic Sans MS Bold Italic
+NameArray:0,Win,1,Comic Sans MS
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Consolas
+FamilyName:Consolas
+StyleName:Regular
+FullName:Consolas
+MenuName:Consolas
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\consola.ttf
+DataFormat:sfntData
+FileLength:459180
+FileModTime:1651875563
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Consolas
+NameArray:0,Win,1,Consolas
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Consolas-Bold
+FamilyName:Consolas
+StyleName:Bold
+FullName:Consolas Bold
+MenuName:Consolas
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\consolab.ttf
+DataFormat:sfntData
+FileLength:397896
+FileModTime:1651875563
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Consolas Bold
+NameArray:0,Win,1,Consolas
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Consolas-Italic
+FamilyName:Consolas
+StyleName:Italic
+FullName:Consolas Italic
+MenuName:Consolas
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\consolai.ttf
+DataFormat:sfntData
+FileLength:467584
+FileModTime:1651875563
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Consolas Italic
+NameArray:0,Win,1,Consolas
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Consolas-BoldItalic
+FamilyName:Consolas
+StyleName:Bold Italic
+FullName:Consolas Bold Italic
+MenuName:Consolas
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\consolaz.ttf
+DataFormat:sfntData
+FileLength:407956
+FileModTime:1651875563
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Consolas Bold Italic
+NameArray:0,Win,1,Consolas
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Constantia
+FamilyName:Constantia
+StyleName:Regular
+FullName:Constantia
+MenuName:Constantia
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\constan.ttf
+DataFormat:sfntData
+FileLength:448376
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Constantia
+NameArray:0,Win,1,Constantia
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Constantia-Bold
+FamilyName:Constantia
+StyleName:Bold
+FullName:Constantia Bold
+MenuName:Constantia
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\constanb.ttf
+DataFormat:sfntData
+FileLength:451824
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Constantia Bold
+NameArray:0,Win,1,Constantia
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Constantia-Italic
+FamilyName:Constantia
+StyleName:Italic
+FullName:Constantia Italic
+MenuName:Constantia
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\constani.ttf
+DataFormat:sfntData
+FileLength:448748
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Constantia Italic
+NameArray:0,Win,1,Constantia
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Constantia-BoldItalic
+FamilyName:Constantia
+StyleName:Bold Italic
+FullName:Constantia Bold Italic
+MenuName:Constantia
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\constanz.ttf
+DataFormat:sfntData
+FileLength:455564
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Constantia Bold Italic
+NameArray:0,Win,1,Constantia
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Corbel
+FamilyName:Corbel
+StyleName:Regular
+FullName:Corbel
+MenuName:Corbel
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\corbel.ttf
+DataFormat:sfntData
+FileLength:277168
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Corbel
+NameArray:0,Win,1,Corbel
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Corbel-Bold
+FamilyName:Corbel
+StyleName:Bold
+FullName:Corbel Bold
+MenuName:Corbel
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\corbelb.ttf
+DataFormat:sfntData
+FileLength:290908
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Corbel Bold
+NameArray:0,Win,1,Corbel
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Corbel-Italic
+FamilyName:Corbel
+StyleName:Italic
+FullName:Corbel Italic
+MenuName:Corbel
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\corbeli.ttf
+DataFormat:sfntData
+FileLength:284690
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Corbel Italic
+NameArray:0,Win,1,Corbel
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CorbelLight
+FamilyName:Corbel
+StyleName:Light
+FullName:Corbel Light
+MenuName:Corbel Light
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\corbell.ttf
+DataFormat:sfntData
+FileLength:172256
+FileModTime:1651875564
+WeightClass:300
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Corbel Light
+NameArray:0,Win,1,Corbel Light
+NameArray:0,Win,16,Corbel
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CorbelLight-Italic
+FamilyName:Corbel
+StyleName:Light Italic
+FullName:Corbel Light Italic
+MenuName:Corbel Light
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\corbelli.ttf
+DataFormat:sfntData
+FileLength:169228
+FileModTime:1651875564
+WeightClass:300
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Corbel Light Italic
+NameArray:0,Win,1,Corbel Light
+NameArray:0,Win,16,Corbel
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Corbel-BoldItalic
+FamilyName:Corbel
+StyleName:Bold Italic
+FullName:Corbel Bold Italic
+MenuName:Corbel
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\corbelz.ttf
+DataFormat:sfntData
+FileLength:294692
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Corbel Bold Italic
+NameArray:0,Win,1,Corbel
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CordiaNew
+FamilyName:Cordia New
+StyleName:Regular
+FullName:Cordia New
+MenuName:Cordia New
+StyleBits:0
+FamilyNameNative:Cordia New
+StyleNameNative:Regular
+FullNameNative:Cordia New Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\cordia.ttc
+TTCOffset:56
+DataFormat:sfntData
+FileLength:378588
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Cordia New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CordiaNew-Bold
+FamilyName:Cordia New
+StyleName:Bold
+FullName:Cordia New Bold
+MenuName:Cordia New
+StyleBits:2
+FamilyNameNative:Cordia New
+StyleNameNative:Bold
+FullNameNative:Cordia New Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\cordia.ttc
+TTCOffset:404
+DataFormat:sfntData
+FileLength:378588
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Cordia New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CordiaNew-BoldItalic
+FamilyName:Cordia New
+StyleName:Bold Italic
+FullName:Cordia New Bold Italic
+MenuName:Cordia New
+StyleBits:3
+FamilyNameNative:Cordia New
+StyleNameNative:Bold Italic
+FullNameNative:Cordia New Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\cordia.ttc
+TTCOffset:752
+DataFormat:sfntData
+FileLength:378588
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,Cordia New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CordiaNew-Italic
+FamilyName:Cordia New
+StyleName:Italic
+FullName:Cordia New Italic
+MenuName:Cordia New
+StyleBits:1
+FamilyNameNative:Cordia New
+StyleNameNative:Italic
+FullNameNative:Cordia New Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\cordia.ttc
+TTCOffset:1100
+DataFormat:sfntData
+FileLength:378588
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,Cordia New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CordiaUPC
+FamilyName:CordiaUPC
+StyleName:Regular
+FullName:CordiaUPC
+MenuName:CordiaUPC
+StyleBits:0
+FamilyNameNative:CordiaUPC
+StyleNameNative:Regular
+FullNameNative:CordiaUPC Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\cordia.ttc
+TTCOffset:1448
+DataFormat:sfntData
+FileLength:378588
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,CordiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CordiaUPC-Bold
+FamilyName:CordiaUPC
+StyleName:Bold
+FullName:CordiaUPC Bold
+MenuName:CordiaUPC
+StyleBits:2
+FamilyNameNative:CordiaUPC
+StyleNameNative:Bold
+FullNameNative:CordiaUPC Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\cordia.ttc
+TTCOffset:1796
+DataFormat:sfntData
+FileLength:378588
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,CordiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CordiaUPC-BoldItalic
+FamilyName:CordiaUPC
+StyleName:Bold Italic
+FullName:CordiaUPC Bold Italic
+MenuName:CordiaUPC
+StyleBits:3
+FamilyNameNative:CordiaUPC
+StyleNameNative:Bold Italic
+FullNameNative:CordiaUPC Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\cordia.ttc
+TTCOffset:2144
+DataFormat:sfntData
+FileLength:378588
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,CordiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CordiaUPC-Italic
+FamilyName:CordiaUPC
+StyleName:Italic
+FullName:CordiaUPC Italic
+MenuName:CordiaUPC
+StyleBits:1
+FamilyNameNative:CordiaUPC
+StyleNameNative:Italic
+FullNameNative:CordiaUPC Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\cordia.ttc
+TTCOffset:2492
+DataFormat:sfntData
+FileLength:378588
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,CordiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\coue1255.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\coue1256.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\coue1257.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\couf1255.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\couf1256.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\couf1257.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CourierNewPSMT
+FamilyName:Courier New
+StyleName:Regular
+FullName:Courier New
+MenuName:Courier New
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\cour.ttf
+DataFormat:sfntData
+FileLength:806504
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Courier New
+NameArray:0,Win,1,Courier New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CourierNewPS-BoldMT
+FamilyName:Courier New
+StyleName:Bold
+FullName:Courier New Bold
+MenuName:Courier New
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\courbd.ttf
+DataFormat:sfntData
+FileLength:805244
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Courier New Bold
+NameArray:0,Win,1,Courier New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CourierNewPS-BoldItalicMT
+FamilyName:Courier New
+StyleName:Bold Italic
+FullName:Courier New Bold Italic
+MenuName:Courier New
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\courbi.ttf
+DataFormat:sfntData
+FileLength:577488
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Courier New Bold Italic
+NameArray:0,Win,1,Courier New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\coure.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\couree.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\coureg.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\courer.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\couret.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\courf.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\courfe.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\courfg.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\courfr.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\courft.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CourierNewPS-ItalicMT
+FamilyName:Courier New
+StyleName:Italic
+FullName:Courier New Italic
+MenuName:Courier New
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\couri.ttf
+DataFormat:sfntData
+FileLength:667440
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Courier New Italic
+NameArray:0,Win,1,Courier New
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cvgafix.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\cvgasys.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\desktop.ini
+FileModTime:1651875752
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\dos737.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\dos869.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\dosapp.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Dubai-Bold
+FamilyName:Dubai
+StyleName:Bold
+FullName:Dubai Bold
+MenuName:Dubai
+StyleBits:2
+FamilyNameNative:Dubai
+StyleNameNative:Bold
+FullNameNative:Dubai Bold
+WritingScript:Arabic
+OutlineFileName:C:\Windows\Fonts\\DUBAI-BOLD.TTF
+DataFormat:sfntData
+FileLength:179268
+FileModTime:1764543568
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Dubai Bold
+NameArray:0,Win,1,Dubai
+NameArray:0,Win,16,Dubai
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Dubai-Light
+FamilyName:Dubai
+StyleName:Light
+FullName:Dubai Light
+MenuName:Dubai Light
+StyleBits:0
+FamilyNameNative:Dubai
+StyleNameNative:Light
+FullNameNative:Dubai Light
+WritingScript:Arabic
+OutlineFileName:C:\Windows\Fonts\\DUBAI-LIGHT.TTF
+DataFormat:sfntData
+FileLength:179648
+FileModTime:1764543568
+WeightClass:300
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Dubai Light
+NameArray:0,Win,1,Dubai Light
+NameArray:0,Win,16,Dubai
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Dubai-Medium
+FamilyName:Dubai
+StyleName:Medium
+FullName:Dubai Medium
+MenuName:Dubai Medium
+StyleBits:0
+FamilyNameNative:Dubai
+StyleNameNative:Medium
+FullNameNative:Dubai Medium
+WritingScript:Arabic
+OutlineFileName:C:\Windows\Fonts\\DUBAI-MEDIUM.TTF
+DataFormat:sfntData
+FileLength:179432
+FileModTime:1764543568
+WeightClass:500
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Dubai Medium
+NameArray:0,Win,1,Dubai Medium
+NameArray:0,Win,16,Dubai
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Dubai-Regular
+FamilyName:Dubai
+StyleName:Regular
+FullName:Dubai Regular
+MenuName:Dubai
+StyleBits:0
+FamilyNameNative:Dubai
+StyleNameNative:Regular
+FullNameNative:Dubai Regular
+WritingScript:Arabic
+OutlineFileName:C:\Windows\Fonts\\DUBAI-REGULAR.TTF
+DataFormat:sfntData
+FileLength:181484
+FileModTime:1764543568
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Dubai Regular
+NameArray:0,Win,1,Dubai
+NameArray:0,Win,16,Dubai
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Ebrima
+FamilyName:Ebrima
+StyleName:Regular
+FullName:Ebrima
+MenuName:Ebrima
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ebrima.ttf
+DataFormat:sfntData
+FileLength:921480
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Ebrima
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Ebrima-Bold
+FamilyName:Ebrima
+StyleName:Bold
+FullName:Ebrima Bold
+MenuName:Ebrima
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ebrimabd.ttf
+DataFormat:sfntData
+FileLength:929968
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Ebrima
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega40737.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega40850.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega40852.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega40857.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega40866.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega40869.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega40woa.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega80737.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega80850.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega80852.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega80857.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega80866.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega80869.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ega80woa.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\fms_metadata.xml
+FileModTime:1651875752
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:FranklinGothic-Medium
+FamilyName:Franklin Gothic Medium
+StyleName:Regular
+FullName:Franklin Gothic Medium
+MenuName:Franklin Gothic Medium
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\framd.ttf
+DataFormat:sfntData
+FileLength:133632
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Franklin Gothic Medium
+NameArray:0,Win,1,Franklin Gothic Medium
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:FranklinGothic-MediumItalic
+FamilyName:Franklin Gothic Medium
+StyleName:Italic
+FullName:Franklin Gothic Medium Italic
+MenuName:Franklin Gothic Medium
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\framdit.ttf
+DataFormat:sfntData
+FileLength:148728
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Franklin Gothic Medium Italic
+NameArray:0,Win,1,Franklin Gothic Medium
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Gabriola
+FamilyName:Gabriola
+StyleName:Regular
+FullName:Gabriola
+MenuName:Gabriola
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\Gabriola.ttf
+DataFormat:sfntData
+FileLength:1806004
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Gabriola
+NameArray:0,Win,1,Gabriola
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Gadugi
+FamilyName:Gadugi
+StyleName:Regular
+FullName:Gadugi
+MenuName:Gadugi
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\gadugi.ttf
+DataFormat:sfntData
+FileLength:242684
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Gadugi
+NameArray:0,Win,1,Gadugi
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Gadugi-Bold
+FamilyName:Gadugi
+StyleName:Bold
+FullName:Gadugi Bold
+MenuName:Gadugi
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\gadugib.ttf
+DataFormat:sfntData
+FileLength:249236
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Gadugi Bold
+NameArray:0,Win,1,Gadugi
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Garamond
+FamilyName:Garamond
+StyleName:Regular
+FullName:Garamond
+MenuName:Garamond
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\GARA.TTF
+DataFormat:sfntData
+FileLength:198072
+FileModTime:1764543564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Garamond
+NameArray:0,Win,1,Garamond
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Garamond-Bold
+FamilyName:Garamond
+StyleName:Bold
+FullName:Garamond Bold
+MenuName:Garamond
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\GARABD.TTF
+DataFormat:sfntData
+FileLength:199772
+FileModTime:1764543564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Garamond Bold
+NameArray:0,Win,1,Garamond
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Garamond-Italic
+FamilyName:Garamond
+StyleName:Italic
+FullName:Garamond Italic
+MenuName:Garamond
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\GARAIT.TTF
+DataFormat:sfntData
+FileLength:189464
+FileModTime:1764543564
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Garamond Italic
+NameArray:0,Win,1,Garamond
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Georgia
+FamilyName:Georgia
+StyleName:Regular
+FullName:Georgia
+MenuName:Georgia
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\georgia.ttf
+DataFormat:sfntData
+FileLength:219712
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Georgia
+NameArray:0,Win,1,Georgia
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Georgia-Bold
+FamilyName:Georgia
+StyleName:Bold
+FullName:Georgia Bold
+MenuName:Georgia
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\georgiab.ttf
+DataFormat:sfntData
+FileLength:207476
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Georgia Bold
+NameArray:0,Win,1,Georgia
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Georgia-Italic
+FamilyName:Georgia
+StyleName:Italic
+FullName:Georgia Italic
+MenuName:Georgia
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\georgiai.ttf
+DataFormat:sfntData
+FileLength:208444
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Georgia Italic
+NameArray:0,Win,1,Georgia
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Georgia-BoldItalic
+FamilyName:Georgia
+StyleName:Bold Italic
+FullName:Georgia Bold Italic
+MenuName:Georgia
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\georgiaz.ttf
+DataFormat:sfntData
+FileLength:211780
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Georgia Bold Italic
+NameArray:0,Win,1,Georgia
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CenturyGothic
+FamilyName:Century Gothic
+StyleName:Regular
+FullName:Century Gothic
+MenuName:Century Gothic
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\GOTHIC.TTF
+DataFormat:sfntData
+FileLength:137568
+FileModTime:1764543555
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Century Gothic
+NameArray:0,Win,1,Century Gothic
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CenturyGothic-Bold
+FamilyName:Century Gothic
+StyleName:Bold
+FullName:Century Gothic Bold
+MenuName:Century Gothic
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\GOTHICB.TTF
+DataFormat:sfntData
+FileLength:129676
+FileModTime:1764543555
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Century Gothic Bold
+NameArray:0,Win,1,Century Gothic
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CenturyGothic-BoldItalic
+FamilyName:Century Gothic
+StyleName:Bold Italic
+FullName:Century Gothic Bold Italic
+MenuName:Century Gothic
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\GOTHICBI.TTF
+DataFormat:sfntData
+FileLength:139084
+FileModTime:1764543555
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Century Gothic Bold Italic
+NameArray:0,Win,1,Century Gothic
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:CenturyGothic-Italic
+FamilyName:Century Gothic
+StyleName:Italic
+FullName:Century Gothic Italic
+MenuName:Century Gothic
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\GOTHICI.TTF
+DataFormat:sfntData
+FileLength:148520
+FileModTime:1764543555
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Century Gothic Italic
+NameArray:0,Win,1,Century Gothic
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\h8514fix.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\h8514oem.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\h8514sys.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Microsoft-Himalaya
+FamilyName:Microsoft Himalaya
+StyleName:Regular
+FullName:Microsoft Himalaya
+MenuName:Microsoft Himalaya
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\himalaya.ttf
+DataFormat:sfntData
+FileLength:572776
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Microsoft Himalaya
+NameArray:0,Win,1,Microsoft Himalaya
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:HoloLensMDL2Assets
+FamilyName:HoloLens MDL2 Assets
+StyleName:Regular
+FullName:HoloLens MDL2 Assets
+MenuName:HoloLens MDL2 Assets
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\holomdl2.ttf
+DataFormat:sfntData
+FileLength:40264
+FileModTime:1651883972
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,HoloLens MDL2 Assets
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\hvgafix.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\hvgasys.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Impact
+FamilyName:Impact
+StyleName:Regular
+FullName:Impact
+MenuName:Impact
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\impact.ttf
+DataFormat:sfntData
+FileLength:206784
+FileModTime:1651875564
+WeightClass:400
+WidthClass:3
+AngleClass:0
+NameArray:0,Mac,4,Impact
+NameArray:0,Win,1,Impact
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:InkFree
+FamilyName:Ink Free
+StyleName:Regular
+FullName:Ink Free
+MenuName:Ink Free
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\Inkfree.ttf
+DataFormat:sfntData
+FileLength:198972
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Ink Free
+NameArray:0,Win,1,Ink Free
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\j8514fix.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\j8514oem.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\j8514sys.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:JavaneseText
+FamilyName:Javanese Text
+StyleName:Regular
+FullName:Javanese Text
+MenuName:Javanese Text
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\javatext.ttf
+DataFormat:sfntData
+FileLength:305448
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Javanese Text
+NameArray:0,Win,1,Javanese Text
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\jsmalle.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\jsmallf.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\jvgafix.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\jvgasys.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:LeelawadeeUI-Bold
+FamilyName:Leelawadee UI
+StyleName:Bold
+FullName:Leelawadee UI Bold
+MenuName:Leelawadee UI
+StyleBits:2
+FamilyNameNative:Leelawadee UI
+StyleNameNative:Bold
+FullNameNative:Leelawadee UI Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\LeelaUIb.ttf
+DataFormat:sfntData
+FileLength:327420
+FileModTime:1651875558
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Leelawadee UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Leelawadee
+FamilyName:Leelawadee
+StyleName:Regular
+FullName:Leelawadee
+MenuName:Leelawadee
+StyleBits:0
+FamilyNameNative:Leelawadee
+StyleNameNative:Regular
+FullNameNative:Leelawadee Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\leelawad.ttf
+DataFormat:sfntData
+FileLength:95756
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Leelawadee
+NameArray:0,Win,1,Leelawadee
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Leelawadee-Bold
+FamilyName:Leelawadee
+StyleName:Bold
+FullName:Leelawadee Bold
+MenuName:Leelawadee
+StyleBits:2
+FamilyNameNative:Leelawadee
+StyleNameNative:Bold
+FullNameNative:Leelawadee Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\leelawdb.ttf
+DataFormat:sfntData
+FileLength:95640
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Leelawadee Bold
+NameArray:0,Win,1,Leelawadee
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:LeelawadeeUI
+FamilyName:Leelawadee UI
+StyleName:Regular
+FullName:Leelawadee UI
+MenuName:Leelawadee UI
+StyleBits:0
+FamilyNameNative:Leelawadee UI
+StyleNameNative:Regular
+FullNameNative:Leelawadee UI Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\LeelawUI.ttf
+DataFormat:sfntData
+FileLength:393764
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Leelawadee UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:LeelawadeeUI-Semilight
+FamilyName:Leelawadee UI
+StyleName:Semilight
+FullName:Leelawadee UI Semilight
+MenuName:Leelawadee UI Semilight
+StyleBits:0
+FamilyNameNative:Leelawadee UI
+StyleNameNative:Semilight
+FullNameNative:Leelawadee UI Semilight
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\LeelUIsl.ttf
+DataFormat:sfntData
+FileLength:386264
+FileModTime:1651875558
+WeightClass:350
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Leelawadee UI Semilight
+NameArray:0,Win,16,Leelawadee UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:LucidaConsole
+FamilyName:Lucida Console
+StyleName:Regular
+FullName:Lucida Console
+MenuName:Lucida Console
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\lucon.ttf
+DataFormat:sfntData
+FileLength:111108
+FileModTime:1651875570
+WeightClass:400
+WidthClass:4
+AngleClass:0
+NameArray:0,Mac,4,Lucida Console
+NameArray:0,Win,1,Lucida Console
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:LucidaSansUnicode
+FamilyName:Lucida Sans Unicode
+StyleName:Regular
+FullName:Lucida Sans Unicode
+MenuName:Lucida Sans Unicode
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\l_10646.ttf
+DataFormat:sfntData
+FileLength:309516
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Lucida Sans Unicode
+NameArray:0,Win,1,Lucida Sans Unicode
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MalgunGothic
+FamilyName:Malgun Gothic
+StyleName:Regular
+FullName:Malgun Gothic
+MenuName:Malgun Gothic
+StyleBits:0
+FamilyNameNative:맑은 고딕
+StyleNameNative:Regular
+FullNameNative:맑은 고딕
+WritingScript:Korean
+OutlineFileName:C:\Windows\Fonts\\malgun.ttf
+DataFormat:sfntData
+FileLength:13457164
+FileModTime:1651875558
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Malgun Gothic
+NameArray:0,Win,1,Malgun Gothic
+NameArray:3,Win,1,맑은 고딕
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MalgunGothicBold
+FamilyName:Malgun Gothic
+StyleName:Bold
+FullName:Malgun Gothic Bold
+MenuName:Malgun Gothic
+StyleBits:2
+FamilyNameNative:맑은 고딕
+StyleNameNative:Bold
+FullNameNative:맑은 고딕 Bold
+WritingScript:Korean
+OutlineFileName:C:\Windows\Fonts\\malgunbd.ttf
+DataFormat:sfntData
+FileLength:12598360
+FileModTime:1651875605
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Malgun Gothic Bold
+NameArray:0,Win,1,Malgun Gothic
+NameArray:3,Win,1,맑은 고딕
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MalgunGothic-Semilight
+FamilyName:Malgun Gothic
+StyleName:Semilight
+FullName:Malgun Gothic Semilight
+MenuName:Malgun Gothic Semilight
+StyleBits:0
+FamilyNameNative:맑은 고딕
+StyleNameNative:Semilight
+FullNameNative:맑은 고딕 Semilight
+WritingScript:Korean
+OutlineFileName:C:\Windows\Fonts\\malgunsl.ttf
+DataFormat:sfntData
+FileLength:5083156
+FileModTime:1651875605
+WeightClass:300
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Malgun Gothic Semilight
+NameArray:0,Win,1,Malgun Gothic Semilight
+NameArray:0,Win,16,Malgun Gothic
+NameArray:3,Win,1,맑은 고딕 Semilight
+NameArray:3,Win,16,맑은 고딕
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Marlett
+FamilyName:Marlett
+StyleName:Regular
+FullName:Marlett
+MenuName:Marlett
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\marlett.ttf
+DataFormat:sfntData
+FileLength:27724
+FileModTime:1651875564
+WeightClass:500
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Marlett
+NameArray:0,Win,1,Marlett
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftSansSerif
+FamilyName:Microsoft Sans Serif
+StyleName:Regular
+FullName:Microsoft Sans Serif
+MenuName:Microsoft Sans Serif
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\micross.ttf
+DataFormat:sfntData
+FileLength:888236
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Microsoft Sans Serif
+NameArray:0,Win,1,Microsoft Sans Serif
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MingLiU-ExtB
+FamilyName:MingLiU-ExtB
+StyleName:Regular
+FullName:MingLiU-ExtB
+MenuName:MingLiU-ExtB
+StyleBits:0
+FamilyNameNative:細明體-ExtB
+StyleNameNative:Regular
+FullNameNative:細明體-ExtB
+WritingScript:TraditionalChinese
+OutlineFileName:C:\Windows\Fonts\\mingliub.ttc
+TTCOffset:36
+DataFormat:sfntData
+FileLength:36786404
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,MingLiU-ExtB
+NameArray:2,Win,1,細明體-ExtB
+NameArray:0,Win,1,MingLiU-ExtB
+NameArray:2,Win,1,細明體-ExtB
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:PMingLiU-ExtB
+FamilyName:PMingLiU-ExtB
+StyleName:Regular
+FullName:PMingLiU-ExtB
+MenuName:PMingLiU-ExtB
+StyleBits:0
+FamilyNameNative:新細明體-ExtB
+StyleNameNative:Regular
+FullNameNative:新細明體-ExtB
+WritingScript:TraditionalChinese
+OutlineFileName:C:\Windows\Fonts\\mingliub.ttc
+TTCOffset:336
+DataFormat:sfntData
+FileLength:36786404
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,PMingLiU-ExtB
+NameArray:2,Win,1,新細明體-ExtB
+NameArray:0,Win,1,PMingLiU-ExtB
+NameArray:2,Win,1,新細明體-ExtB
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Ming-Lt-HKSCS-ExtB
+FamilyName:MingLiU_HKSCS-ExtB
+StyleName:Regular
+FullName:MingLiU_HKSCS-ExtB
+MenuName:MingLiU_HKSCS-ExtB
+StyleBits:0
+FamilyNameNative:細明體_HKSCS-ExtB
+StyleNameNative:Regular
+FullNameNative:細明體_HKSCS-ExtB
+WritingScript:TraditionalChinese
+OutlineFileName:C:\Windows\Fonts\\mingliub.ttc
+TTCOffset:636
+DataFormat:sfntData
+FileLength:36786404
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,MingLiU_HKSCS-ExtB
+NameArray:2,Win,1,細明體_HKSCS-ExtB
+NameArray:0,Win,1,MingLiU_HKSCS-ExtB
+NameArray:2,Win,1,細明體_HKSCS-ExtB
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MyanmarText
+FamilyName:Myanmar Text
+StyleName:Regular
+FullName:Myanmar Text
+MenuName:Myanmar Text
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\mmrtext.ttf
+DataFormat:sfntData
+FileLength:354468
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Myanmar Text
+NameArray:0,Win,1,Myanmar Text
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MyanmarText-Bold
+FamilyName:Myanmar Text
+StyleName:Bold
+FullName:Myanmar Text Bold
+MenuName:Myanmar Text
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\mmrtextb.ttf
+DataFormat:sfntData
+FileLength:336328
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Myanmar Text Bold
+NameArray:0,Win,1,Myanmar Text
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\modern.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MongolianBaiti
+FamilyName:Mongolian Baiti
+StyleName:Regular
+FullName:Mongolian Baiti
+MenuName:Mongolian Baiti
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\monbaiti.ttf
+DataFormat:sfntData
+FileLength:289052
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Mongolian Baiti
+NameArray:0,Win,1,Mongolian Baiti
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MS-Gothic
+FamilyName:MS Gothic
+StyleName:Regular
+FullName:MS Gothic
+MenuName:MS Gothic
+StyleBits:0
+FamilyNameNative:ＭＳ ゴシック
+StyleNameNative:標準
+FullNameNative:ＭＳ ゴシック
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\msgothic.ttc
+TTCOffset:36
+DataFormat:sfntData
+FileLength:8990160
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,MS Gothic
+NameArray:1,Win,1,ＭＳ ゴシック
+NameArray:0,Win,1,MS Gothic
+NameArray:1,Win,1,ＭＳ ゴシック
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MS-UIGothic
+FamilyName:MS UI Gothic
+StyleName:Regular
+FullName:MS UI Gothic
+MenuName:MS UI Gothic
+StyleBits:0
+FamilyNameNative:MS UI Gothic
+StyleNameNative:標準
+FullNameNative:MS UI Gothic 標準
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\msgothic.ttc
+TTCOffset:416
+DataFormat:sfntData
+FileLength:8990160
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,MS UI Gothic
+NameArray:1,Win,1,MS UI Gothic
+NameArray:0,Win,1,MS UI Gothic
+NameArray:1,Win,1,MS UI Gothic
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MS-PGothic
+FamilyName:MS PGothic
+StyleName:Regular
+FullName:MS PGothic
+MenuName:MS PGothic
+StyleBits:0
+FamilyNameNative:ＭＳ Ｐゴシック
+StyleNameNative:標準
+FullNameNative:ＭＳ Ｐゴシック
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\msgothic.ttc
+TTCOffset:812
+DataFormat:sfntData
+FileLength:8990160
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,MS PGothic
+NameArray:1,Win,1,ＭＳ Ｐゴシック
+NameArray:0,Win,1,MS PGothic
+NameArray:1,Win,1,ＭＳ Ｐゴシック
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftJhengHeiRegular
+FamilyName:Microsoft JhengHei
+StyleName:Regular
+FullName:Microsoft JhengHei
+MenuName:Microsoft JhengHei
+StyleBits:0
+FamilyNameNative:微軟正黑體
+StyleNameNative:Regular
+FullNameNative:微軟正黑體
+WritingScript:TraditionalChinese
+OutlineFileName:C:\Windows\Fonts\\msjh.ttc
+TTCOffset:32
+DataFormat:sfntData
+FileLength:21402152
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:2,Win,1,微軟正黑體
+NameArray:0,Win,1,Microsoft JhengHei
+NameArray:2,Win,1,微軟正黑體
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftJhengHeiUIRegular
+FamilyName:Microsoft JhengHei UI
+StyleName:Regular
+FullName:Microsoft JhengHei UI
+MenuName:Microsoft JhengHei UI
+StyleBits:0
+FamilyNameNative:Microsoft JhengHei UI
+StyleNameNative:Regular
+FullNameNative:Microsoft JhengHei UI Regular
+WritingScript:TraditionalChinese
+OutlineFileName:C:\Windows\Fonts\\msjh.ttc
+TTCOffset:444
+DataFormat:sfntData
+FileLength:21402152
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:2,Win,1,Microsoft JhengHei UI
+NameArray:0,Win,1,Microsoft JhengHei UI
+NameArray:2,Win,1,Microsoft JhengHei UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftJhengHeiBold
+FamilyName:Microsoft JhengHei
+StyleName:Bold
+FullName:Microsoft JhengHei Bold
+MenuName:Microsoft JhengHei
+StyleBits:2
+FamilyNameNative:微軟正黑體
+StyleNameNative:Bold
+FullNameNative:微軟正黑體 Bold
+WritingScript:TraditionalChinese
+OutlineFileName:C:\Windows\Fonts\\msjhbd.ttc
+TTCOffset:32
+DataFormat:sfntData
+FileLength:14441192
+FileModTime:1704459944
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:2,Win,1,微軟正黑體
+NameArray:0,Win,1,Microsoft JhengHei
+NameArray:2,Win,1,微軟正黑體
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftJhengHeiUIBold
+FamilyName:Microsoft JhengHei UI
+StyleName:Bold
+FullName:Microsoft JhengHei UI Bold
+MenuName:Microsoft JhengHei UI
+StyleBits:2
+FamilyNameNative:Microsoft JhengHei UI
+StyleNameNative:Bold
+FullNameNative:Microsoft JhengHei UI Bold
+WritingScript:TraditionalChinese
+OutlineFileName:C:\Windows\Fonts\\msjhbd.ttc
+TTCOffset:444
+DataFormat:sfntData
+FileLength:14441192
+FileModTime:1704459944
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:2,Win,1,Microsoft JhengHei UI
+NameArray:0,Win,1,Microsoft JhengHei UI
+NameArray:2,Win,1,Microsoft JhengHei UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftJhengHeiLight
+FamilyName:Microsoft JhengHei
+StyleName:Light
+FullName:Microsoft JhengHei Light
+MenuName:Microsoft JhengHei Light
+StyleBits:0
+FamilyNameNative:微軟正黑體
+StyleNameNative:Light
+FullNameNative:微軟正黑體 Light
+WritingScript:TraditionalChinese
+OutlineFileName:C:\Windows\Fonts\\msjhl.ttc
+TTCOffset:32
+DataFormat:sfntData
+FileLength:12875740
+FileModTime:1651875604
+WeightClass:290
+WidthClass:5
+AngleClass:0
+NameArray:2,Win,1,微軟正黑體 Light
+NameArray:2,Win,16,微軟正黑體
+NameArray:0,Win,1,Microsoft JhengHei Light
+NameArray:0,Win,16,Microsoft JhengHei
+NameArray:2,Win,1,微軟正黑體 Light
+NameArray:2,Win,16,微軟正黑體
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftJhengHeiUILight
+FamilyName:Microsoft JhengHei UI
+StyleName:Light
+FullName:Microsoft JhengHei UI Light
+MenuName:Microsoft JhengHei UI Light
+StyleBits:0
+FamilyNameNative:Microsoft JhengHei UI
+StyleNameNative:Light
+FullNameNative:Microsoft JhengHei UI Light
+WritingScript:TraditionalChinese
+OutlineFileName:C:\Windows\Fonts\\msjhl.ttc
+TTCOffset:444
+DataFormat:sfntData
+FileLength:12875740
+FileModTime:1651875604
+WeightClass:290
+WidthClass:5
+AngleClass:0
+NameArray:2,Win,1,Microsoft JhengHei UI Light
+NameArray:2,Win,16,Microsoft JhengHei UI
+NameArray:0,Win,1,Microsoft JhengHei UI Light
+NameArray:0,Win,16,Microsoft JhengHei UI
+NameArray:2,Win,1,Microsoft JhengHei UI Light
+NameArray:2,Win,16,Microsoft JhengHei UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftUighur-Bold
+FamilyName:Microsoft Uighur
+StyleName:Bold
+FullName:Microsoft Uighur Bold
+MenuName:Microsoft Uighur
+StyleBits:2
+FamilyNameNative:Microsoft Uighur
+StyleNameNative:Bold
+FullNameNative:Microsoft Uighur Bold
+WritingScript:Arabic
+OutlineFileName:C:\Windows\Fonts\\MSUIGHUB.TTF
+DataFormat:sfntData
+FileLength:247348
+FileModTime:1764543528
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,18,Microsoft Uighur Bold
+NameArray:0,Mac,4,Microsoft Uighur Bold
+NameArray:0,Win,1,Microsoft Uighur
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftUighur
+FamilyName:Microsoft Uighur
+StyleName:Regular
+FullName:Microsoft Uighur
+MenuName:Microsoft Uighur
+StyleBits:0
+FamilyNameNative:Microsoft Uighur
+StyleNameNative:Regular
+FullNameNative:Microsoft Uighur Regular
+WritingScript:Arabic
+OutlineFileName:C:\Windows\Fonts\\MSUIGHUR.TTF
+DataFormat:sfntData
+FileLength:222632
+FileModTime:1764543528
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,18,Microsoft Uighur
+NameArray:0,Mac,4,Microsoft Uighur
+NameArray:0,Win,1,Microsoft Uighur
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftYaHei
+FamilyName:Microsoft YaHei
+StyleName:Regular
+FullName:Microsoft YaHei
+MenuName:Microsoft YaHei
+StyleBits:0
+FamilyNameNative:微软雅黑
+StyleNameNative:Regular
+FullNameNative:微软雅黑
+WritingScript:SimplifiedChinese
+OutlineFileName:C:\Windows\Fonts\\msyh.ttc
+TTCOffset:32
+DataFormat:sfntData
+FileLength:19704352
+FileModTime:1763373528
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Microsoft YaHei
+NameArray:25,Win,1,微软雅黑
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftYaHeiUI
+FamilyName:Microsoft YaHei UI
+StyleName:Regular
+FullName:Microsoft YaHei UI
+MenuName:Microsoft YaHei UI
+StyleBits:0
+FamilyNameNative:Microsoft YaHei UI
+StyleNameNative:Regular
+FullNameNative:Microsoft YaHei UI Regular
+WritingScript:SimplifiedChinese
+OutlineFileName:C:\Windows\Fonts\\msyh.ttc
+TTCOffset:444
+DataFormat:sfntData
+FileLength:19704352
+FileModTime:1763373528
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Microsoft YaHei UI
+NameArray:25,Win,1,Microsoft YaHei UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftYaHei-Bold
+FamilyName:Microsoft YaHei
+StyleName:Bold
+FullName:Microsoft YaHei Bold
+MenuName:Microsoft YaHei
+StyleBits:2
+FamilyNameNative:微软雅黑
+StyleNameNative:Bold
+FullNameNative:微软雅黑 Bold
+WritingScript:SimplifiedChinese
+OutlineFileName:C:\Windows\Fonts\\msyhbd.ttc
+TTCOffset:32
+DataFormat:sfntData
+FileLength:16883552
+FileModTime:1763373609
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Microsoft YaHei
+NameArray:25,Win,1,微软雅黑
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftYaHeiUI-Bold
+FamilyName:Microsoft YaHei UI
+StyleName:Bold
+FullName:Microsoft YaHei UI Bold
+MenuName:Microsoft YaHei UI
+StyleBits:2
+FamilyNameNative:Microsoft YaHei UI
+StyleNameNative:Bold
+FullNameNative:Microsoft YaHei UI Bold
+WritingScript:SimplifiedChinese
+OutlineFileName:C:\Windows\Fonts\\msyhbd.ttc
+TTCOffset:444
+DataFormat:sfntData
+FileLength:16883552
+FileModTime:1763373609
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Microsoft YaHei UI
+NameArray:25,Win,1,Microsoft YaHei UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftYaHeiLight
+FamilyName:Microsoft YaHei
+StyleName:Light
+FullName:Microsoft YaHei Light
+MenuName:Microsoft YaHei Light
+StyleBits:0
+FamilyNameNative:微软雅黑
+StyleNameNative:Light
+FullNameNative:微软雅黑 Light
+WritingScript:SimplifiedChinese
+OutlineFileName:C:\Windows\Fonts\\msyhl.ttc
+TTCOffset:32
+DataFormat:sfntData
+FileLength:12189612
+FileModTime:1763373609
+WeightClass:290
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Microsoft YaHei Light
+NameArray:0,Win,16,Microsoft YaHei
+NameArray:25,Win,1,微软雅黑 Light
+NameArray:25,Win,16,微软雅黑
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftYaHeiUILight
+FamilyName:Microsoft YaHei UI
+StyleName:Light
+FullName:Microsoft YaHei UI Light
+MenuName:Microsoft YaHei UI Light
+StyleBits:0
+FamilyNameNative:Microsoft YaHei UI
+StyleNameNative:Light
+FullNameNative:Microsoft YaHei UI Light
+WritingScript:SimplifiedChinese
+OutlineFileName:C:\Windows\Fonts\\msyhl.ttc
+TTCOffset:444
+DataFormat:sfntData
+FileLength:12189612
+FileModTime:1763373609
+WeightClass:290
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Microsoft YaHei UI Light
+NameArray:0,Win,16,Microsoft YaHei UI
+NameArray:25,Win,1,Microsoft YaHei UI Light
+NameArray:25,Win,16,Microsoft YaHei UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Microsoft-Yi-Baiti
+FamilyName:Microsoft Yi Baiti
+StyleName:Regular
+FullName:Microsoft Yi Baiti
+MenuName:Microsoft Yi Baiti
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\msyi.ttf
+DataFormat:sfntData
+FileLength:301180
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Microsoft Yi Baiti
+NameArray:0,Win,1,Microsoft Yi Baiti
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MonotypeCorsiva
+FamilyName:Monotype Corsiva
+StyleName:Regular
+FullName:Monotype Corsiva
+MenuName:Monotype Corsiva
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\MTCORSVA.TTF
+DataFormat:sfntData
+FileLength:157360
+FileModTime:1764543528
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Monotype Corsiva
+NameArray:0,Win,1,Monotype Corsiva
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MT-Extra
+FamilyName:MT Extra
+StyleName:Regular
+FullName:MT Extra
+MenuName:MT Extra
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\MTEXTRA.TTF
+DataFormat:sfntData
+FileLength:9024
+FileModTime:1764543528
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,MT Extra
+NameArray:0,Win,1,MT Extra
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MVBoli
+FamilyName:MV Boli
+StyleName:Regular
+FullName:MV Boli
+MenuName:MV Boli
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\mvboli.ttf
+DataFormat:sfntData
+FileLength:79320
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,MV Boli
+NameArray:0,Win,1,MV Boli
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:NirmalaUI
+FamilyName:Nirmala UI
+StyleName:Regular
+FullName:Nirmala UI
+MenuName:Nirmala UI
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\Nirmala.ttf
+DataFormat:sfntData
+FileLength:1535692
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Nirmala UI
+NameArray:0,Win,1,Nirmala UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:NirmalaUI-Bold
+FamilyName:Nirmala UI
+StyleName:Bold
+FullName:Nirmala UI Bold
+MenuName:Nirmala UI
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\NirmalaB.ttf
+DataFormat:sfntData
+FileLength:1490236
+FileModTime:1651875559
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Nirmala UI Bold
+NameArray:0,Win,1,Nirmala UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:NirmalaUI-Semilight
+FamilyName:Nirmala UI
+StyleName:Semilight
+FullName:Nirmala UI Semilight
+MenuName:Nirmala UI Semilight
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\NirmalaS.ttf
+DataFormat:sfntData
+FileLength:1568068
+FileModTime:1651875559
+WeightClass:350
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Nirmala UI Semilight
+NameArray:0,Win,1,Nirmala UI Semilight
+NameArray:0,Win,16,Nirmala UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftNewTaiLue
+FamilyName:Microsoft New Tai Lue
+StyleName:Regular
+FullName:Microsoft New Tai Lue
+MenuName:Microsoft New Tai Lue
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ntailu.ttf
+DataFormat:sfntData
+FileLength:74464
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Microsoft New Tai Lue
+NameArray:0,Win,1,Microsoft New Tai Lue
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftNewTaiLue-Bold
+FamilyName:Microsoft New Tai Lue
+StyleName:Bold
+FullName:Microsoft New Tai Lue Bold
+MenuName:Microsoft New Tai Lue
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ntailub.ttf
+DataFormat:sfntData
+FileLength:67168
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Microsoft New Tai Lue Bold
+NameArray:0,Win,1,Microsoft New Tai Lue
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:PalatinoLinotype-Roman
+FamilyName:Palatino Linotype
+StyleName:Regular
+FullName:Palatino Linotype
+MenuName:Palatino Linotype
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\pala.ttf
+DataFormat:sfntData
+FileLength:472284
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Palatino Linotype
+NameArray:0,Win,1,Palatino Linotype
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:PalatinoLinotype-Bold
+FamilyName:Palatino Linotype
+StyleName:Bold
+FullName:Palatino Linotype Bold
+MenuName:Palatino Linotype
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\palab.ttf
+DataFormat:sfntData
+FileLength:419932
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Palatino Linotype Bold
+NameArray:0,Win,1,Palatino Linotype
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:PalatinoLinotype-BoldItalic
+FamilyName:Palatino Linotype
+StyleName:Bold Italic
+FullName:Palatino Linotype Bold Italic
+MenuName:Palatino Linotype
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\palabi.ttf
+DataFormat:sfntData
+FileLength:335292
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Palatino Linotype Bold Italic
+NameArray:0,Win,1,Palatino Linotype
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:PalatinoLinotype-Italic
+FamilyName:Palatino Linotype
+StyleName:Italic
+FullName:Palatino Linotype Italic
+MenuName:Palatino Linotype
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\palai.ttf
+DataFormat:sfntData
+FileLength:413708
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Palatino Linotype Italic
+NameArray:0,Win,1,Palatino Linotype
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftPhagsPa
+FamilyName:Microsoft PhagsPa
+StyleName:Regular
+FullName:Microsoft PhagsPa
+MenuName:Microsoft PhagsPa
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\phagspa.ttf
+DataFormat:sfntData
+FileLength:93720
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Microsoft PhagsPa
+NameArray:0,Win,1,Microsoft PhagsPa
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftPhagsPa-Bold
+FamilyName:Microsoft PhagsPa
+StyleName:Bold
+FullName:Microsoft PhagsPa Bold
+MenuName:Microsoft PhagsPa
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\phagspab.ttf
+DataFormat:sfntData
+FileLength:97476
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Microsoft PhagsPa Bold
+NameArray:0,Win,1,Microsoft PhagsPa
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MSReferenceSansSerif
+FamilyName:MS Reference Sans Serif
+StyleName:Regular
+FullName:MS Reference Sans Serif
+MenuName:MS Reference Sans Serif
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\REFSAN.TTF
+DataFormat:sfntData
+FileLength:220172
+FileModTime:1764543555
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,MS Reference Sans Serif
+NameArray:0,Win,1,MS Reference Sans Serif
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MSReferenceSpecialty
+FamilyName:MS Reference Specialty
+StyleName:Regular
+FullName:MS Reference Specialty
+MenuName:MS Reference Specialty
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\REFSPCL.TTF
+DataFormat:sfntData
+FileLength:53288
+FileModTime:1764543555
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,MS Reference Specialty
+NameArray:0,Win,1,MS Reference Specialty
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\roman.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\s8514fix.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\s8514oem.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\s8514sys.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SansSerifCollection
+FamilyName:Sans Serif Collection
+StyleName:Regular
+FullName:Sans Serif Collection
+MenuName:Sans Serif Collection
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\SansSerifCollection.ttf
+DataFormat:sfntData
+FileLength:1336432
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Sans Serif Collection
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\script.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeMDL2Assets
+FamilyName:Segoe MDL2 Assets
+StyleName:Regular
+FullName:Segoe MDL2 Assets
+MenuName:Segoe MDL2 Assets
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\segmdl2.ttf
+DataFormat:sfntData
+FileLength:283820
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Segoe MDL2 Assets
+NameArray:0,Win,1,Segoe MDL2 Assets
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeFluentIcons
+FamilyName:Segoe Fluent Icons
+StyleName:Regular
+FullName:Segoe Fluent Icons
+MenuName:Segoe Fluent Icons
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\SegoeIcons.ttf
+DataFormat:sfntData
+FileLength:451924
+FileModTime:1763373529
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Segoe Fluent Icons
+NameArray:0,Win,1,Segoe Fluent Icons
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoePrint
+FamilyName:Segoe Print
+StyleName:Regular
+FullName:Segoe Print
+MenuName:Segoe Print
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\segoepr.ttf
+DataFormat:sfntData
+FileLength:168404
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Segoe Print
+NameArray:0,Win,1,Segoe Print
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoePrint-Bold
+FamilyName:Segoe Print
+StyleName:Bold
+FullName:Segoe Print Bold
+MenuName:Segoe Print
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\segoeprb.ttf
+DataFormat:sfntData
+FileLength:167800
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Segoe Print Bold
+NameArray:0,Win,1,Segoe Print
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeScript
+FamilyName:Segoe Script
+StyleName:Regular
+FullName:Segoe Script
+MenuName:Segoe Script
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\segoesc.ttf
+DataFormat:sfntData
+FileLength:597476
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Segoe Script
+NameArray:0,Win,1,Segoe Script
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeScript-Bold
+FamilyName:Segoe Script
+StyleName:Bold
+FullName:Segoe Script Bold
+MenuName:Segoe Script
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\segoescb.ttf
+DataFormat:sfntData
+FileLength:593028
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Segoe Script Bold
+NameArray:0,Win,1,Segoe Script
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUI
+FamilyName:Segoe UI
+StyleName:Regular
+FullName:Segoe UI
+MenuName:Segoe UI
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\segoeui.ttf
+DataFormat:sfntData
+FileLength:975088
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUI-Bold
+FamilyName:Segoe UI
+StyleName:Bold
+FullName:Segoe UI Bold
+MenuName:Segoe UI
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\segoeuib.ttf
+DataFormat:sfntData
+FileLength:964768
+FileModTime:1651875559
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUI-Italic
+FamilyName:Segoe UI
+StyleName:Italic
+FullName:Segoe UI Italic
+MenuName:Segoe UI
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\segoeuii.ttf
+DataFormat:sfntData
+FileLength:532220
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUI-Light
+FamilyName:Segoe UI
+StyleName:Light
+FullName:Segoe UI Light
+MenuName:Segoe UI Light
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\segoeuil.ttf
+DataFormat:sfntData
+FileLength:925552
+FileModTime:1651875559
+WeightClass:300
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Segoe UI Light
+NameArray:0,Win,16,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUI-Semilight
+FamilyName:Segoe UI
+StyleName:Semilight
+FullName:Segoe UI Semilight
+MenuName:Segoe UI Semilight
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\segoeuisl.ttf
+DataFormat:sfntData
+FileLength:863836
+FileModTime:1651875559
+WeightClass:350
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Segoe UI Semilight
+NameArray:0,Win,16,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUI-BoldItalic
+FamilyName:Segoe UI
+StyleName:Bold Italic
+FullName:Segoe UI Bold Italic
+MenuName:Segoe UI
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\segoeuiz.ttf
+DataFormat:sfntData
+FileLength:544004
+FileModTime:1651875559
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUIBlack
+FamilyName:Segoe UI
+StyleName:Black
+FullName:Segoe UI Black
+MenuName:Segoe UI Black
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\seguibl.ttf
+DataFormat:sfntData
+FileLength:324260
+FileModTime:1651875559
+WeightClass:900
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Segoe UI Black
+NameArray:0,Win,16,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUIBlack-Italic
+FamilyName:Segoe UI
+StyleName:Black Italic
+FullName:Segoe UI Black Italic
+MenuName:Segoe UI Black
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\seguibli.ttf
+DataFormat:sfntData
+FileLength:356008
+FileModTime:1651875564
+WeightClass:900
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,Segoe UI Black
+NameArray:0,Win,16,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUIEmoji
+FamilyName:Segoe UI Emoji
+StyleName:Regular
+FullName:Segoe UI Emoji
+MenuName:Segoe UI Emoji
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\seguiemj.ttf
+DataFormat:sfntData
+FileLength:12417712
+FileModTime:1763373529
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Segoe UI Emoji
+NameArray:0,Win,1,Segoe UI Emoji
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUIHistoric
+FamilyName:Segoe UI Historic
+StyleName:Regular
+FullName:Segoe UI Historic
+MenuName:Segoe UI Historic
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\seguihis.ttf
+DataFormat:sfntData
+FileLength:1606568
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Segoe UI Historic
+NameArray:0,Win,1,Segoe UI Historic
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUI-LightItalic
+FamilyName:Segoe UI
+StyleName:Light Italic
+FullName:Segoe UI Light Italic
+MenuName:Segoe UI Light
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\seguili.ttf
+DataFormat:sfntData
+FileLength:461608
+FileModTime:1651875564
+WeightClass:300
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,Segoe UI Light
+NameArray:0,Win,16,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUI-Semibold
+FamilyName:Segoe UI
+StyleName:Semibold
+FullName:Segoe UI Semibold
+MenuName:Segoe UI Semibold
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\seguisb.ttf
+DataFormat:sfntData
+FileLength:991152
+FileModTime:1651875559
+WeightClass:600
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Segoe UI Semibold
+NameArray:0,Win,16,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUI-SemiboldItalic
+FamilyName:Segoe UI
+StyleName:Semibold Italic
+FullName:Segoe UI Semibold Italic
+MenuName:Segoe UI Semibold
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\seguisbi.ttf
+DataFormat:sfntData
+FileLength:458708
+FileModTime:1651875564
+WeightClass:600
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,Segoe UI Semibold
+NameArray:0,Win,16,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUI-SemilightItalic
+FamilyName:Segoe UI
+StyleName:Semilight Italic
+FullName:Segoe UI Semilight Italic
+MenuName:Segoe UI Semilight
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\seguisli.ttf
+DataFormat:sfntData
+FileLength:438896
+FileModTime:1651875564
+WeightClass:350
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,Segoe UI Semilight
+NameArray:0,Win,16,Segoe UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUISymbol
+FamilyName:Segoe UI Symbol
+StyleName:Regular
+FullName:Segoe UI Symbol
+MenuName:Segoe UI Symbol
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\seguisym.ttf
+DataFormat:sfntData
+FileLength:2454728
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Segoe UI Symbol
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SegoeUIVariable
+FamilyName:Segoe UI Variable
+StyleName:Regular
+FullName:Segoe UI Variable
+MenuName:Segoe UI Variable
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\SegUIVar.ttf
+DataFormat:sfntData
+FileLength:1851000
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,18,Segoe UI Variable
+NameArray:0,Mac,4,Segoe UI Variable
+NameArray:0,Win,1,Segoe UI Variable
+NameArray:0,Win,16,Segoe UI Variable
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sere1255.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sere1256.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sere1257.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\serf1255.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\serf1256.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\serf1257.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\serife.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\serifee.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\serifeg.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\serifer.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\serifet.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\seriff.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\seriffe.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\seriffg.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\seriffr.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\serifft.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SimSun
+FamilyName:SimSun
+StyleName:Regular
+FullName:SimSun
+MenuName:SimSun
+StyleBits:0
+FamilyNameNative:宋体
+StyleNameNative:常规
+FullNameNative:宋体
+WritingScript:SimplifiedChinese
+OutlineFileName:C:\Windows\Fonts\\simsun.ttc
+TTCOffset:32
+DataFormat:sfntData
+FileLength:18070492
+FileModTime:1763373529
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,SimSun
+NameArray:0,Win,1,SimSun
+NameArray:25,Win,1,宋体
+NameArray:25,Win,1,宋体
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:NSimSun
+FamilyName:NSimSun
+StyleName:Regular
+FullName:NSimSun
+MenuName:NSimSun
+StyleBits:0
+FamilyNameNative:新宋体
+StyleNameNative:常规
+FullNameNative:新宋体
+WritingScript:SimplifiedChinese
+OutlineFileName:C:\Windows\Fonts\\simsun.ttc
+TTCOffset:396
+DataFormat:sfntData
+FileLength:18070492
+FileModTime:1763373529
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,NSimSun
+NameArray:0,Win,1,NSimSun
+NameArray:25,Win,1,新宋体
+NameArray:25,Win,1,新宋体
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SimSun-ExtB
+FamilyName:SimSun-ExtB
+StyleName:Regular
+FullName:SimSun-ExtB
+MenuName:SimSun-ExtB
+StyleBits:0
+FamilyNameNative:SimSun-ExtB
+StyleNameNative:Regular
+FullNameNative:SimSun-ExtB Regular
+WritingScript:SimplifiedChinese
+OutlineFileName:C:\Windows\Fonts\\simsunb.ttf
+DataFormat:sfntData
+FileLength:21894056
+FileModTime:1763373536
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,SimSun-ExtB
+NameArray:0,Win,1,SimSun-ExtB
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SimSun-ExtG
+FamilyName:SimSun-ExtG
+StyleName:Regular
+FullName:SimSun-ExtG
+MenuName:SimSun-ExtG
+StyleBits:0
+FamilyNameNative:SimSun-ExtG
+StyleNameNative:Regular
+FullNameNative:SimSun-ExtG Regular
+WritingScript:SimplifiedChinese
+OutlineFileName:C:\Windows\Fonts\\SimsunExtG.ttf
+DataFormat:sfntData
+FileLength:3549508
+FileModTime:1763373536
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,SimSun-ExtG
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SitkaTextItalic
+FamilyName:Sitka
+StyleName:Text Italic
+FullName:Sitka Text Italic
+MenuName:Sitka Text
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\SitkaVF-Italic.ttf
+DataFormat:sfntData
+FileLength:558964
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Sitka Text Italic
+NameArray:0,Win,1,Sitka Text
+NameArray:0,Win,16,Sitka
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SitkaText
+FamilyName:Sitka
+StyleName:Text
+FullName:Sitka Text
+MenuName:Sitka Text
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\SitkaVF.ttf
+DataFormat:sfntData
+FileLength:517100
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Sitka Text
+NameArray:0,Win,1,Sitka Text
+NameArray:0,Win,16,Sitka
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smae1255.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smae1256.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smae1257.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smaf1255.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smaf1256.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smaf1257.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smalle.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smallee.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smalleg.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smaller.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smallet.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smallf.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smallfe.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smallfg.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smallfr.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\smallft.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SourceCodePro-Black
+FamilyName:Source Code Pro
+StyleName:Black
+FullName:Source Code Pro Black
+MenuName:Source Code Pro Black
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\SourceCodePro-Black.ttf
+DataFormat:sfntData
+FileLength:103764
+FileModTime:1607474596
+WeightClass:900
+WidthClass:5
+AngleClass:0
+DesignSize:100
+NameArray:0,Mac,4,Source Code Pro Black
+NameArray:0,Win,1,Source Code Pro Black
+NameArray:0,Win,16,Source Code Pro
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SourceCodePro-Bold
+FamilyName:Source Code Pro
+StyleName:Bold
+FullName:Source Code Pro Bold
+MenuName:Source Code Pro
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\SourceCodePro-Bold.ttf
+DataFormat:sfntData
+FileLength:103512
+FileModTime:1607474596
+WeightClass:700
+WidthClass:5
+AngleClass:0
+DesignSize:100
+NameArray:0,Mac,4,Source Code Pro Bold
+NameArray:0,Win,1,Source Code Pro
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SourceCodePro-ExtraLight
+FamilyName:Source Code Pro
+StyleName:ExtraLight
+FullName:Source Code Pro ExtraLight
+MenuName:Source Code Pro ExtraLight
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\SourceCodePro-ExtraLight.ttf
+DataFormat:sfntData
+FileLength:104760
+FileModTime:1607474596
+WeightClass:200
+WidthClass:5
+AngleClass:0
+DesignSize:100
+NameArray:0,Mac,4,Source Code Pro ExtraLight
+NameArray:0,Win,1,Source Code Pro ExtraLight
+NameArray:0,Win,16,Source Code Pro
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SourceCodePro-Light
+FamilyName:Source Code Pro
+StyleName:Light
+FullName:Source Code Pro Light
+MenuName:Source Code Pro Light
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\SourceCodePro-Light.ttf
+DataFormat:sfntData
+FileLength:104408
+FileModTime:1607474596
+WeightClass:300
+WidthClass:5
+AngleClass:0
+DesignSize:100
+NameArray:0,Mac,4,Source Code Pro Light
+NameArray:0,Win,1,Source Code Pro Light
+NameArray:0,Win,16,Source Code Pro
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SourceCodePro-Regular
+FamilyName:Source Code Pro
+StyleName:Regular
+FullName:Source Code Pro
+MenuName:Source Code Pro
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\SourceCodePro-Regular.ttf
+DataFormat:sfntData
+FileLength:103820
+FileModTime:1607474596
+WeightClass:400
+WidthClass:5
+AngleClass:0
+DesignSize:100
+NameArray:0,Mac,4,Source Code Pro
+NameArray:0,Win,1,Source Code Pro
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SourceCodePro-Semibold
+FamilyName:Source Code Pro
+StyleName:Semibold
+FullName:Source Code Pro Semibold
+MenuName:Source Code Pro Semibold
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\SourceCodePro-Semibold.ttf
+DataFormat:sfntData
+FileLength:103500
+FileModTime:1607474596
+WeightClass:600
+WidthClass:5
+AngleClass:0
+DesignSize:100
+NameArray:0,Mac,4,Source Code Pro Semibold
+NameArray:0,Win,1,Source Code Pro Semibold
+NameArray:0,Win,16,Source Code Pro
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ssee1255.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ssee1256.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ssee1257.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ssee874.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ssef1255.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ssef1256.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ssef1257.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\ssef874.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sserife.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sserifee.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sserifeg.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sserifer.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sserifet.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sseriff.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sseriffe.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sseriffg.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sseriffr.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\sserifft.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\StaticCache.dat
+FileModTime:1763373559
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\svgafix.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\svgasys.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Sylfaen
+FamilyName:Sylfaen
+StyleName:Regular
+FullName:Sylfaen
+MenuName:Sylfaen
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\sylfaen.ttf
+DataFormat:sfntData
+FileLength:259980
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Sylfaen
+NameArray:0,Win,1,Sylfaen
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:SymbolMT
+FamilyName:Symbol
+StyleName:Regular
+FullName:Symbol
+MenuName:Symbol
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\symbol.ttf
+DataFormat:sfntData
+FileLength:69036
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Symbol
+NameArray:0,Win,1,Symbol
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Tahoma
+FamilyName:Tahoma
+StyleName:Regular
+FullName:Tahoma
+MenuName:Tahoma
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\tahoma.ttf
+DataFormat:sfntData
+FileLength:951868
+FileModTime:1651875564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Tahoma
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Tahoma-Bold
+FamilyName:Tahoma
+StyleName:Bold
+FullName:Tahoma Bold
+MenuName:Tahoma
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\tahomabd.ttf
+DataFormat:sfntData
+FileLength:880644
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Tahoma
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftTaiLe
+FamilyName:Microsoft Tai Le
+StyleName:Regular
+FullName:Microsoft Tai Le
+MenuName:Microsoft Tai Le
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\taile.ttf
+DataFormat:sfntData
+FileLength:67568
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Microsoft Tai Le
+NameArray:0,Win,1,Microsoft Tai Le
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:MicrosoftTaiLe-Bold
+FamilyName:Microsoft Tai Le
+StyleName:Bold
+FullName:Microsoft Tai Le Bold
+MenuName:Microsoft Tai Le
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\taileb.ttf
+DataFormat:sfntData
+FileLength:58532
+FileModTime:1651875564
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Microsoft Tai Le Bold
+NameArray:0,Win,1,Microsoft Tai Le
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:TimesNewRomanPSMT
+FamilyName:Times New Roman
+StyleName:Regular
+FullName:Times New Roman
+MenuName:Times New Roman
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\times.ttf
+DataFormat:sfntData
+FileLength:1206884
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Times New Roman
+NameArray:0,Win,1,Times New Roman
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:TimesNewRomanPS-BoldMT
+FamilyName:Times New Roman
+StyleName:Bold
+FullName:Times New Roman Bold
+MenuName:Times New Roman
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\timesbd.ttf
+DataFormat:sfntData
+FileLength:1185876
+FileModTime:1651875559
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Times New Roman Bold
+NameArray:0,Win,1,Times New Roman
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:TimesNewRomanPS-BoldItalicMT
+FamilyName:Times New Roman
+StyleName:Bold Italic
+FullName:Times New Roman Bold Italic
+MenuName:Times New Roman
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\timesbi.ttf
+DataFormat:sfntData
+FileLength:918940
+FileModTime:1651875559
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Times New Roman Bold Italic
+NameArray:0,Win,1,Times New Roman
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:TimesNewRomanPS-ItalicMT
+FamilyName:Times New Roman
+StyleName:Italic
+FullName:Times New Roman Italic
+MenuName:Times New Roman
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\timesi.ttf
+DataFormat:sfntData
+FileLength:977892
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Times New Roman Italic
+NameArray:0,Win,1,Times New Roman
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:TrebuchetMS
+FamilyName:Trebuchet MS
+StyleName:Regular
+FullName:Trebuchet MS
+MenuName:Trebuchet MS
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\trebuc.ttf
+DataFormat:sfntData
+FileLength:254396
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Trebuchet MS
+NameArray:0,Win,1,Trebuchet MS
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:TrebuchetMS-Bold
+FamilyName:Trebuchet MS
+StyleName:Bold
+FullName:Trebuchet MS Bold
+MenuName:Trebuchet MS
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\trebucbd.ttf
+DataFormat:sfntData
+FileLength:244124
+FileModTime:1651875559
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Trebuchet MS Bold
+NameArray:0,Win,1,Trebuchet MS
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Trebuchet-BoldItalic
+FamilyName:Trebuchet MS
+StyleName:Bold Italic
+FullName:Trebuchet MS Bold Italic
+MenuName:Trebuchet MS
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\trebucbi.ttf
+DataFormat:sfntData
+FileLength:225868
+FileModTime:1651875559
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Trebuchet MS Bold Italic
+NameArray:0,Win,1,Trebuchet MS
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:TrebuchetMS-Italic
+FamilyName:Trebuchet MS
+StyleName:Italic
+FullName:Trebuchet MS Italic
+MenuName:Trebuchet MS
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\trebucit.ttf
+DataFormat:sfntData
+FileLength:252224
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Trebuchet MS Italic
+NameArray:0,Win,1,Trebuchet MS
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:DilleniaUPCBold
+FamilyName:DilleniaUPC
+StyleName:Bold
+FullName:DilleniaUPC Bold
+MenuName:DilleniaUPC
+StyleBits:2
+FamilyNameNative:DilleniaUPC
+StyleNameNative:Bold
+FullNameNative:DilleniaUPC Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcdb.ttf
+DataFormat:sfntData
+FileLength:64840
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,DilleniaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:DilleniaUPCBoldItalic
+FamilyName:DilleniaUPC
+StyleName:Bold Italic
+FullName:DilleniaUPC Bold Italic
+MenuName:DilleniaUPC
+StyleBits:3
+FamilyNameNative:DilleniaUPC
+StyleNameNative:Bold Italic
+FullNameNative:DilleniaUPC Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcdbi.ttf
+DataFormat:sfntData
+FileLength:68692
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,DilleniaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:DilleniaUPCItalic
+FamilyName:DilleniaUPC
+StyleName:Italic
+FullName:DilleniaUPC Italic
+MenuName:DilleniaUPC
+StyleBits:1
+FamilyNameNative:DilleniaUPC
+StyleNameNative:Italic
+FullNameNative:DilleniaUPC Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcdi.ttf
+DataFormat:sfntData
+FileLength:69724
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,DilleniaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:DilleniaUPC
+FamilyName:DilleniaUPC
+StyleName:Regular
+FullName:DilleniaUPC
+MenuName:DilleniaUPC
+StyleBits:0
+FamilyNameNative:DilleniaUPC
+StyleNameNative:Regular
+FullNameNative:DilleniaUPC Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcdl.ttf
+DataFormat:sfntData
+FileLength:69348
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,DilleniaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:EucrosiaUPCBold
+FamilyName:EucrosiaUPC
+StyleName:Bold
+FullName:EucrosiaUPC Bold
+MenuName:EucrosiaUPC
+StyleBits:2
+FamilyNameNative:EucrosiaUPC
+StyleNameNative:Bold
+FullNameNative:EucrosiaUPC Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upceb.ttf
+DataFormat:sfntData
+FileLength:73812
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,EucrosiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:EucrosiaUPCBoldItalic
+FamilyName:EucrosiaUPC
+StyleName:Bold Italic
+FullName:EucrosiaUPC Bold Italic
+MenuName:EucrosiaUPC
+StyleBits:3
+FamilyNameNative:EucrosiaUPC
+StyleNameNative:Bold Italic
+FullNameNative:EucrosiaUPC Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcebi.ttf
+DataFormat:sfntData
+FileLength:76668
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,EucrosiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:EucrosiaUPCItalic
+FamilyName:EucrosiaUPC
+StyleName:Italic
+FullName:EucrosiaUPC Italic
+MenuName:EucrosiaUPC
+StyleBits:1
+FamilyNameNative:EucrosiaUPC
+StyleNameNative:Italic
+FullNameNative:EucrosiaUPC Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcei.ttf
+DataFormat:sfntData
+FileLength:76192
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,EucrosiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:EucrosiaUPC
+FamilyName:EucrosiaUPC
+StyleName:Regular
+FullName:EucrosiaUPC
+MenuName:EucrosiaUPC
+StyleBits:0
+FamilyNameNative:EucrosiaUPC
+StyleNameNative:Regular
+FullNameNative:EucrosiaUPC Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcel.ttf
+DataFormat:sfntData
+FileLength:72448
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,EucrosiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:FreesiaUPCBold
+FamilyName:FreesiaUPC
+StyleName:Bold
+FullName:FreesiaUPC Bold
+MenuName:FreesiaUPC
+StyleBits:2
+FamilyNameNative:FreesiaUPC
+StyleNameNative:Bold
+FullNameNative:FreesiaUPC Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcfb.ttf
+DataFormat:sfntData
+FileLength:64880
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,FreesiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:FreesiaUPCBoldItalic
+FamilyName:FreesiaUPC
+StyleName:Bold Italic
+FullName:FreesiaUPC Bold Italic
+MenuName:FreesiaUPC
+StyleBits:3
+FamilyNameNative:FreesiaUPC
+StyleNameNative:Bold Italic
+FullNameNative:FreesiaUPC Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcfbi.ttf
+DataFormat:sfntData
+FileLength:68636
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,FreesiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:FreesiaUPCItalic
+FamilyName:FreesiaUPC
+StyleName:Italic
+FullName:FreesiaUPC Italic
+MenuName:FreesiaUPC
+StyleBits:1
+FamilyNameNative:FreesiaUPC
+StyleNameNative:Italic
+FullNameNative:FreesiaUPC Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcfi.ttf
+DataFormat:sfntData
+FileLength:68132
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,FreesiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:FreesiaUPC
+FamilyName:FreesiaUPC
+StyleName:Regular
+FullName:FreesiaUPC
+MenuName:FreesiaUPC
+StyleBits:0
+FamilyNameNative:FreesiaUPC
+StyleNameNative:Regular
+FullNameNative:FreesiaUPC Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcfl.ttf
+DataFormat:sfntData
+FileLength:64704
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,FreesiaUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:IrisUPCBold
+FamilyName:IrisUPC
+StyleName:Bold
+FullName:IrisUPC Bold
+MenuName:IrisUPC
+StyleBits:2
+FamilyNameNative:IrisUPC
+StyleNameNative:Bold
+FullNameNative:IrisUPC Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcib.ttf
+DataFormat:sfntData
+FileLength:71820
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,IrisUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:IrisUPCBoldItalic
+FamilyName:IrisUPC
+StyleName:Bold Italic
+FullName:IrisUPC Bold Italic
+MenuName:IrisUPC
+StyleBits:3
+FamilyNameNative:IrisUPC
+StyleNameNative:Bold Italic
+FullNameNative:IrisUPC Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcibi.ttf
+DataFormat:sfntData
+FileLength:74936
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,IrisUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:IrisUPCItalic
+FamilyName:IrisUPC
+StyleName:Italic
+FullName:IrisUPC Italic
+MenuName:IrisUPC
+StyleBits:1
+FamilyNameNative:IrisUPC
+StyleNameNative:Italic
+FullNameNative:IrisUPC Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcii.ttf
+DataFormat:sfntData
+FileLength:74260
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,IrisUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:IrisUPC
+FamilyName:IrisUPC
+StyleName:Regular
+FullName:IrisUPC
+MenuName:IrisUPC
+StyleBits:0
+FamilyNameNative:IrisUPC
+StyleNameNative:Regular
+FullNameNative:IrisUPC Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcil.ttf
+DataFormat:sfntData
+FileLength:70892
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,IrisUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:JasmineUPCBold
+FamilyName:JasmineUPC
+StyleName:Bold
+FullName:JasmineUPC Bold
+MenuName:JasmineUPC
+StyleBits:2
+FamilyNameNative:JasmineUPC
+StyleNameNative:Bold
+FullNameNative:JasmineUPC Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcjb.ttf
+DataFormat:sfntData
+FileLength:75248
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,JasmineUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:JasmineUPCBoldItalic
+FamilyName:JasmineUPC
+StyleName:Bold Italic
+FullName:JasmineUPC Bold Italic
+MenuName:JasmineUPC
+StyleBits:3
+FamilyNameNative:JasmineUPC
+StyleNameNative:Bold Italic
+FullNameNative:JasmineUPC Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcjbi.ttf
+DataFormat:sfntData
+FileLength:79112
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,JasmineUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:JasmineUPCItalic
+FamilyName:JasmineUPC
+StyleName:Italic
+FullName:JasmineUPC Italic
+MenuName:JasmineUPC
+StyleBits:1
+FamilyNameNative:JasmineUPC
+StyleNameNative:Italic
+FullNameNative:JasmineUPC Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcji.ttf
+DataFormat:sfntData
+FileLength:77176
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,JasmineUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:JasmineUPC
+FamilyName:JasmineUPC
+StyleName:Regular
+FullName:JasmineUPC
+MenuName:JasmineUPC
+StyleBits:0
+FamilyNameNative:JasmineUPC
+StyleNameNative:Regular
+FullNameNative:JasmineUPC Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcjl.ttf
+DataFormat:sfntData
+FileLength:73376
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,JasmineUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:KodchiangUPCBold
+FamilyName:KodchiangUPC
+StyleName:Bold
+FullName:KodchiangUPC Bold
+MenuName:KodchiangUPC
+StyleBits:2
+FamilyNameNative:KodchiangUPC
+StyleNameNative:Bold
+FullNameNative:KodchiangUPC Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upckb.ttf
+DataFormat:sfntData
+FileLength:65544
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,KodchiangUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:KodchiangUPCBoldItalic
+FamilyName:KodchiangUPC
+StyleName:Bold Italic
+FullName:KodchiangUPC Bold Italic
+MenuName:KodchiangUPC
+StyleBits:3
+FamilyNameNative:KodchiangUPC
+StyleNameNative:Bold Italic
+FullNameNative:KodchiangUPC Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upckbi.ttf
+DataFormat:sfntData
+FileLength:70368
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,KodchiangUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:KodchiangUPCItalic
+FamilyName:KodchiangUPC
+StyleName:Italic
+FullName:KodchiangUPC Italic
+MenuName:KodchiangUPC
+StyleBits:1
+FamilyNameNative:KodchiangUPC
+StyleNameNative:Italic
+FullNameNative:KodchiangUPC Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcki.ttf
+DataFormat:sfntData
+FileLength:68924
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,KodchiangUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:KodchiangUPC
+FamilyName:KodchiangUPC
+StyleName:Regular
+FullName:KodchiangUPC
+MenuName:KodchiangUPC
+StyleBits:0
+FamilyNameNative:KodchiangUPC
+StyleNameNative:Regular
+FullNameNative:KodchiangUPC Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upckl.ttf
+DataFormat:sfntData
+FileLength:64100
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,KodchiangUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:LilyUPCBold
+FamilyName:LilyUPC
+StyleName:Bold
+FullName:LilyUPC Bold
+MenuName:LilyUPC
+StyleBits:2
+FamilyNameNative:LilyUPC
+StyleNameNative:Bold
+FullNameNative:LilyUPC Bold
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upclb.ttf
+DataFormat:sfntData
+FileLength:54988
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,LilyUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:LilyUPCBoldItalic
+FamilyName:LilyUPC
+StyleName:Bold Italic
+FullName:LilyUPC Bold Italic
+MenuName:LilyUPC
+StyleBits:3
+FamilyNameNative:LilyUPC
+StyleNameNative:Bold Italic
+FullNameNative:LilyUPC Bold Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upclbi.ttf
+DataFormat:sfntData
+FileLength:58404
+FileModTime:1651792200
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Win,1,LilyUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:LilyUPCItalic
+FamilyName:LilyUPC
+StyleName:Italic
+FullName:LilyUPC Italic
+MenuName:LilyUPC
+StyleBits:1
+FamilyNameNative:LilyUPC
+StyleNameNative:Italic
+FullNameNative:LilyUPC Italic
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcli.ttf
+DataFormat:sfntData
+FileLength:57372
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,LilyUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:LilyUPC
+FamilyName:LilyUPC
+StyleName:Regular
+FullName:LilyUPC
+MenuName:LilyUPC
+StyleBits:0
+FamilyNameNative:LilyUPC
+StyleNameNative:Regular
+FullNameNative:LilyUPC Regular
+WritingScript:Thai
+OutlineFileName:C:\Windows\Fonts\\upcll.ttf
+DataFormat:sfntData
+FileLength:53604
+FileModTime:1651792200
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,LilyUPC
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Verdana
+FamilyName:Verdana
+StyleName:Regular
+FullName:Verdana
+MenuName:Verdana
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\verdana.ttf
+DataFormat:sfntData
+FileLength:243304
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Verdana
+NameArray:0,Win,1,Verdana
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Verdana-Bold
+FamilyName:Verdana
+StyleName:Bold
+FullName:Verdana Bold
+MenuName:Verdana
+StyleBits:2
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\verdanab.ttf
+DataFormat:sfntData
+FileLength:211260
+FileModTime:1651875559
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Verdana Bold
+NameArray:0,Win,1,Verdana
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Verdana-Italic
+FamilyName:Verdana
+StyleName:Italic
+FullName:Verdana Italic
+MenuName:Verdana
+StyleBits:1
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\verdanai.ttf
+DataFormat:sfntData
+FileLength:223268
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Verdana Italic
+NameArray:0,Win,1,Verdana
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Verdana-BoldItalic
+FamilyName:Verdana
+StyleName:Bold Italic
+FullName:Verdana Bold Italic
+MenuName:Verdana
+StyleBits:3
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\verdanaz.ttf
+DataFormat:sfntData
+FileLength:229800
+FileModTime:1651875559
+WeightClass:700
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,Verdana Bold Italic
+NameArray:0,Win,1,Verdana
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga737.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga775.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga850.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga852.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga855.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga857.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga860.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga861.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga863.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga865.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga866.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga869.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga932.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga936.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga949.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vga950.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgaf1255.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgaf1256.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgaf1257.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgaf874.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgafix.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgafixe.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgafixg.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgafixr.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgafixt.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgaoem.fon
+FileModTime:1651875564
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgas1255.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgas1256.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgas1257.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgas874.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgasys.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgasyse.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgasysg.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgasysr.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:Invalid
+OutlineFileName:C:\Windows\Fonts\\vgasyst.fon
+FileModTime:1651875565
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Webdings
+FamilyName:Webdings
+StyleName:Regular
+FullName:Webdings
+MenuName:Webdings
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\webdings.ttf
+DataFormat:sfntData
+FileLength:120560
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Webdings
+NameArray:0,Win,1,Webdings
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Wingdings-Regular
+FamilyName:Wingdings
+StyleName:Regular
+FullName:Wingdings
+MenuName:Wingdings
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\wingding.ttf
+DataFormat:sfntData
+FileLength:82180
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Wingdings
+NameArray:0,Win,1,Wingdings
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Wingdings2
+FamilyName:Wingdings 2
+StyleName:Regular
+FullName:Wingdings 2
+MenuName:Wingdings 2
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\WINGDNG2.TTF
+DataFormat:sfntData
+FileLength:65788
+FileModTime:1764543564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Wingdings 2
+NameArray:0,Win,1,Wingdings 2
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:Wingdings3
+FamilyName:Wingdings 3
+StyleName:Regular
+FullName:Wingdings 3
+MenuName:Wingdings 3
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\WINGDNG3.TTF
+DataFormat:sfntData
+FileLength:35328
+FileModTime:1764543564
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Mac,4,Wingdings 3
+NameArray:0,Win,1,Wingdings 3
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:YuGothic-Bold
+FamilyName:Yu Gothic
+StyleName:Bold
+FullName:Yu Gothic Bold
+MenuName:Yu Gothic
+StyleBits:2
+FamilyNameNative:游ゴシック
+StyleNameNative:Bold
+FullNameNative:游ゴシック Bold
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\YuGothB.ttc
+TTCOffset:36
+DataFormat:sfntData
+FileLength:14743864
+FileModTime:1651875605
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Yu Gothic
+NameArray:1,Win,1,游ゴシック
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:YuGothicUI-Bold
+FamilyName:Yu Gothic UI
+StyleName:Bold
+FullName:Yu Gothic UI Bold
+MenuName:Yu Gothic UI
+StyleBits:2
+FamilyNameNative:Yu Gothic UI
+StyleNameNative:Bold
+FullNameNative:Yu Gothic UI Bold
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\YuGothB.ttc
+TTCOffset:384
+DataFormat:sfntData
+FileLength:14743864
+FileModTime:1651875605
+WeightClass:700
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Yu Gothic UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:YuGothicUI-Semibold
+FamilyName:Yu Gothic UI
+StyleName:Semibold
+FullName:Yu Gothic UI Semibold
+MenuName:Yu Gothic UI Semibold
+StyleBits:2
+FamilyNameNative:Yu Gothic UI
+StyleNameNative:Semibold
+FullNameNative:Yu Gothic UI Semibold
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\YuGothB.ttc
+TTCOffset:748
+DataFormat:sfntData
+FileLength:14743864
+FileModTime:1651875605
+WeightClass:600
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Yu Gothic UI Semibold
+NameArray:0,Win,16,Yu Gothic UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:YuGothic-Light
+FamilyName:Yu Gothic
+StyleName:Light
+FullName:Yu Gothic Light
+MenuName:Yu Gothic Light
+StyleBits:0
+FamilyNameNative:游ゴシック
+StyleNameNative:Light
+FullNameNative:游ゴシック Light
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\YuGothL.ttc
+TTCOffset:32
+DataFormat:sfntData
+FileLength:13984748
+FileModTime:1651875605
+WeightClass:300
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Yu Gothic Light
+NameArray:0,Win,16,Yu Gothic
+NameArray:1,Win,1,游ゴシック Light
+NameArray:1,Win,16,游ゴシック
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:YuGothicUI-Light
+FamilyName:Yu Gothic UI
+StyleName:Light
+FullName:Yu Gothic UI Light
+MenuName:Yu Gothic UI Light
+StyleBits:0
+FamilyNameNative:Yu Gothic UI
+StyleNameNative:Light
+FullNameNative:Yu Gothic UI Light
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\YuGothL.ttc
+TTCOffset:380
+DataFormat:sfntData
+FileLength:13984748
+FileModTime:1651875605
+WeightClass:300
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Yu Gothic UI Light
+NameArray:0,Win,16,Yu Gothic UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:YuGothic-Medium
+FamilyName:Yu Gothic
+StyleName:Medium
+FullName:Yu Gothic Medium
+MenuName:Yu Gothic Medium
+StyleBits:0
+FamilyNameNative:游ゴシック
+StyleNameNative:Medium
+FullNameNative:游ゴシック Medium
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\YuGothM.ttc
+TTCOffset:32
+DataFormat:sfntData
+FileLength:13923436
+FileModTime:1651875559
+WeightClass:500
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Yu Gothic Medium
+NameArray:0,Win,16,Yu Gothic
+NameArray:1,Win,1,游ゴシック Medium
+NameArray:1,Win,16,游ゴシック
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:YuGothicUI-Regular
+FamilyName:Yu Gothic UI
+StyleName:Regular
+FullName:Yu Gothic UI Regular
+MenuName:Yu Gothic UI
+StyleBits:0
+FamilyNameNative:Yu Gothic UI
+StyleNameNative:Regular
+FullNameNative:Yu Gothic UI Regular
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\YuGothM.ttc
+TTCOffset:380
+DataFormat:sfntData
+FileLength:13923436
+FileModTime:1651875559
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Yu Gothic UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:YuGothic-Regular
+FamilyName:Yu Gothic
+StyleName:Regular
+FullName:Yu Gothic Regular
+MenuName:Yu Gothic
+StyleBits:0
+FamilyNameNative:游ゴシック
+StyleNameNative:Regular
+FullNameNative:游ゴシック Regular
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\YuGothR.ttc
+TTCOffset:32
+DataFormat:sfntData
+FileLength:13851052
+FileModTime:1651875605
+WeightClass:400
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Yu Gothic
+NameArray:1,Win,1,游ゴシック
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:YuGothicUI-Semilight
+FamilyName:Yu Gothic UI
+StyleName:Semilight
+FullName:Yu Gothic UI Semilight
+MenuName:Yu Gothic UI Semilight
+StyleBits:0
+FamilyNameNative:Yu Gothic UI
+StyleNameNative:Semilight
+FullNameNative:Yu Gothic UI Semilight
+WritingScript:Japanese
+OutlineFileName:C:\Windows\Fonts\\YuGothR.ttc
+TTCOffset:380
+DataFormat:sfntData
+FileLength:13851052
+FileModTime:1651875605
+WeightClass:350
+WidthClass:5
+AngleClass:0
+NameArray:0,Win,1,Yu Gothic UI Semilight
+NameArray:0,Win,16,Yu Gothic UI
+%EndFont
+
+%BeginFont
+Handler:DirectoryHandler
+FontType:TrueType
+FontName:ZWAdobeF
+FamilyName:ZWAdobeF
+StyleName:Regular
+FullName:ZWAdobeF
+MenuName:ZWAdobeF
+StyleBits:0
+WritingScript:Roman
+OutlineFileName:C:\Windows\Fonts\\ZWAdobeF.TTF
+DataFormat:sfntData
+FileLength:6800
+FileModTime:1426505658
+WeightClass:400
+WidthClass:5
+AngleClass:1
+NameArray:0,Mac,4,ZWAdobeF
+NameArray:0,Win,1,ZWAdobeF
+%EndFont
+
